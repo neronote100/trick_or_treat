@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:16:52+00:00",
+  "updated_at": "2026-11-28T20:31:30+00:00",
   "articles": [
     {
       "url": "https://note.com/ai_08creator/n/ne567607116c9",
@@ -104,7 +104,7 @@
     {
       "url": "https://note.com/mute_mink3681/n/ndc1527dd4c94",
       "title": "賢者、ボスと対峙する。",
-      "author": "賢者スタン@フォロバ100%",
+      "author": "賢者スタン@メンバーシップ募集中",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/334661278/rectangle_large_type_2_7f64146dddea3271598f766e50fbcf82.png",
       "published_at": "2026-11-11T01:01:21+09:00",
       "project_id": "prince-play",
@@ -4654,7 +4654,7 @@
     {
       "url": "https://note.com/mute_mink3681/n/ne67669d6987a",
       "title": "ハロハロおかしラリー、お菓子を作れる魔法があると聞いて。",
-      "author": "賢者スタン@フォロバ100%",
+      "author": "賢者スタン@メンバーシップ募集中",
       "author_id": "mute_mink3681",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/326283151/rectangle_large_type_2_6b43f2ee451f70d27a12691e3e9d389d.jpeg",
       "published_at": "2026-10-20T02:07:41+09:00",
@@ -5550,6 +5550,16 @@
       "published_at": "2026-11-27T22:50:14+09:00",
       "project_id": "prince-play",
       "first_seen": "2026-11-27T21:07:36+00:00"
+    },
+    {
+      "url": "https://note.com/natty_skink7179/n/n181d98c6b2a9",
+      "title": "聴き比べ【第二夜・昨日公開！】『トワイライトの向こう側』月城玻璃ver. 完成🌙【月光のオフバラード／昨夜22時30分公開】",
+      "author": "枢木 経介｜【note発】ユーチューバー＆【新資本論／ネオ江戸思想家】",
+      "author_id": "natty_skink7179",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/341988129/rectangle_large_type_2_e0e961e24233ed640e03a567a0f8b2dc.png",
+      "published_at": "2026-11-28T22:02:42+09:00",
+      "project_id": "prince-play",
+      "first_seen": "2026-11-28T20:31:26+00:00"
     }
   ],
   "sources": [
@@ -5559,7 +5569,7 @@
       "project_id": "prince-play",
       "tag": "王子ごっこ",
       "ok": true,
-      "items": 201,
+      "items": 202,
       "pages": 5
     },
     {
