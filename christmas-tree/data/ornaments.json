@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:46:42+00:00",
+  "updated_at": "2026-11-30T23:20:26+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -44,7 +44,7 @@
     {
       "url": "https://note.com/late_mugi6/n/n63d29759340a",
       "title": "【告知】12/1よりクリスマスイベント開催します！｜ハートフルツリー",
-      "author": "らて｜届けないラブレター企画12/1〜",
+      "author": "らて｜ハートフルツリー",
       "author_id": "late_mugi6",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340615986/rectangle_large_type_2_24d8ede1c5596eaa02cd2b11ac019e3b.png",
       "published_at": "2026-11-25T20:04:25+09:00",
@@ -174,7 +174,7 @@
     {
       "url": "https://note.com/late_mugi6/n/n8e6f2f32177b",
       "title": "【クリスマス企画】届けないラブレター｜#ハートフルツリー",
-      "author": "らて｜届けないラブレター企画12/1〜",
+      "author": "らて｜ハートフルツリー",
       "author_id": "late_mugi6",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341888065/rectangle_large_type_2_600e95888a2c645e349df20ae0fcb118.jpg",
       "published_at": "2026-11-28T21:30:08+09:00",
@@ -250,6 +250,36 @@
       "published_at": "2026-11-30T12:00:00+09:00",
       "project_id": "confession",
       "first_seen": "2026-11-30T09:46:41+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/n5b3d3b017a43",
+      "title": "🌙あかりさん誕生日おめでとう！！｜これが王子のアンサーだ！【最終回】",
+      "author": "ネロ🌙｜王子｜クリスマス企画【12/1スタート】",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342563206/rectangle_large_type_2_5272dba1780e116a193c09895c1d4f4e.png",
+      "published_at": "2026-11-30T21:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-11-30T23:20:24+00:00"
+    },
+    {
+      "url": "https://note.com/loyal_violet6423/n/neba6dae731dd",
+      "title": "メンバーのみんなへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まめこ｜まめ小鉢女将🍶『人生の資産増やしてこ』",
+      "author_id": "loyal_violet6423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342332604/rectangle_large_type_2_7c31c353ae48eb234b19e23f14148373.png",
+      "published_at": "2026-12-01T05:45:11+09:00",
+      "project_id": "card",
+      "first_seen": "2026-11-30T23:20:25+00:00"
+    },
+    {
+      "url": "https://note.com/good_ixia6698/n/n8cd248b99d65",
+      "title": "12月、楽しむ予定は入ってる？｜サワちゃんの朝のひと言♡",
+      "author": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+      "author_id": "good_ixia6698",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343052209/rectangle_large_type_2_854bdc83e96ccb62a26ca36a5cb4689b.jpg",
+      "published_at": "2026-12-01T07:53:58+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-11-30T23:20:25+00:00"
     }
   ],
   "sources": [
@@ -259,7 +289,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 22,
+      "items": 25,
       "pages": 1
     },
     {
@@ -268,7 +298,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 5,
+      "items": 6,
       "pages": 1
     },
     {
@@ -286,7 +316,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 5,
+      "items": 6,
       "pages": 1
     },
     {
@@ -344,7 +374,7 @@
     {
       "url": "https://note.com/late_mugi6/n/n63d29759340a",
       "title": "【告知】12/1よりクリスマスイベント開催します！｜ハートフルツリー",
-      "author": "らて｜届けないラブレター企画12/1〜",
+      "author": "らて｜ハートフルツリー",
       "author_id": "late_mugi6",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340615986/rectangle_large_type_2_24d8ede1c5596eaa02cd2b11ac019e3b.png",
       "published_at": "2026-11-25T20:04:25+09:00",
@@ -514,7 +544,7 @@
     {
       "url": "https://note.com/late_mugi6/n/n8e6f2f32177b",
       "title": "【クリスマス企画】届けないラブレター｜#ハートフルツリー",
-      "author": "らて｜届けないラブレター企画12/1〜",
+      "author": "らて｜ハートフルツリー",
       "author_id": "late_mugi6",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341888065/rectangle_large_type_2_600e95888a2c645e349df20ae0fcb118.jpg",
       "published_at": "2026-11-28T21:30:08+09:00",
@@ -564,7 +594,7 @@
     {
       "url": "https://note.com/late_mugi6/n/n8e6f2f32177b",
       "title": "【クリスマス企画】届けないラブレター｜#ハートフルツリー",
-      "author": "らて｜届けないラブレター企画12/1〜",
+      "author": "らて｜ハートフルツリー",
       "author_id": "late_mugi6",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341888065/rectangle_large_type_2_600e95888a2c645e349df20ae0fcb118.jpg",
       "published_at": "2026-11-28T21:30:08+09:00",
@@ -680,6 +710,56 @@
       "published_at": "2026-11-30T12:00:00+09:00",
       "project_id": "confession",
       "first_seen": "2026-11-30T09:46:41+00:00"
+    },
+    {
+      "url": "https://note.com/good_ixia6698/n/n8cd248b99d65",
+      "title": "12月、楽しむ予定は入ってる？｜サワちゃんの朝のひと言♡",
+      "author": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+      "author_id": "good_ixia6698",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343052209/rectangle_large_type_2_854bdc83e96ccb62a26ca36a5cb4689b.jpg",
+      "published_at": "2026-12-01T07:53:58+09:00",
+      "project_id": "common",
+      "first_seen": "2026-11-30T23:20:24+00:00"
+    },
+    {
+      "url": "https://note.com/loyal_violet6423/n/neba6dae731dd",
+      "title": "メンバーのみんなへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まめこ｜まめ小鉢女将🍶『人生の資産増やしてこ』",
+      "author_id": "loyal_violet6423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342332604/rectangle_large_type_2_7c31c353ae48eb234b19e23f14148373.png",
+      "published_at": "2026-12-01T05:45:11+09:00",
+      "project_id": "common",
+      "first_seen": "2026-11-30T23:20:24+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/n5b3d3b017a43",
+      "title": "🌙あかりさん誕生日おめでとう！！｜これが王子のアンサーだ！【最終回】",
+      "author": "ネロ🌙｜王子｜クリスマス企画【12/1スタート】",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342563206/rectangle_large_type_2_5272dba1780e116a193c09895c1d4f4e.png",
+      "published_at": "2026-11-30T21:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-11-30T23:20:24+00:00"
+    },
+    {
+      "url": "https://note.com/loyal_violet6423/n/neba6dae731dd",
+      "title": "メンバーのみんなへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まめこ｜まめ小鉢女将🍶『人生の資産増やしてこ』",
+      "author_id": "loyal_violet6423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342332604/rectangle_large_type_2_7c31c353ae48eb234b19e23f14148373.png",
+      "published_at": "2026-12-01T05:45:11+09:00",
+      "project_id": "card",
+      "first_seen": "2026-11-30T23:20:25+00:00"
+    },
+    {
+      "url": "https://note.com/good_ixia6698/n/n8cd248b99d65",
+      "title": "12月、楽しむ予定は入ってる？｜サワちゃんの朝のひと言♡",
+      "author": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+      "author_id": "good_ixia6698",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343052209/rectangle_large_type_2_854bdc83e96ccb62a26ca36a5cb4689b.jpg",
+      "published_at": "2026-12-01T07:53:58+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-11-30T23:20:25+00:00"
     }
   ]
 }
