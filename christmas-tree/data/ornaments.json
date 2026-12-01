@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:24:57+00:00",
+  "updated_at": "2026-12-01T12:08:53+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -289,6 +289,76 @@
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342925778/rectangle_large_type_2_08879d4fef955888e83c92f8f6fb71e9.png",
       "published_at": "",
       "first_seen": "2026-12-01T00:24:57+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/n73be33d37d8f",
+      "title": "samiさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342771094/rectangle_large_type_2_37f6d9e66c15a78cda0bb9b15be7b0b7.png",
+      "published_at": "2026-12-01T12:31:41+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/na5b905e7cad4",
+      "title": "さやきちさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343109076/rectangle_large_type_2_8a20f2b1fe7c2741e98bea9e195ea197.png",
+      "published_at": "2026-12-01T12:30:05+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/ncd3997984b5d",
+      "title": "ウタさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342766689/rectangle_large_type_2_30198bc10b7b2a91de1581adc2e20cb4.png",
+      "published_at": "2026-12-01T12:29:23+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n267ceb8a75b5",
+      "title": "みんなの想いが届きはじめました！｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343237895/rectangle_large_type_2_76b31cefd0f9067e07c91129ff8c0f68.jpg",
+      "published_at": "2026-12-01T17:00:38+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/hono9556/n/nf49e02b5f37c",
+      "title": "クリスマスまでの楽しみが増えました！🎄 ハートフルツリー開幕＆Day100研究報告｜SNS収益化実験Day98",
+      "author": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+      "author_id": "hono9556",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343356243/rectangle_large_type_2_0833b0f6c53ad27c278727fd79673f68.png",
+      "published_at": "2026-12-01T20:52:14+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/rich_daisy612/n/n7415434a8cb6",
+      "title": "11月もありがとう！！大切なnote仲間へ｜ハートフルカード｜ハートフルツリー",
+      "author": "ふるや｜てくてく",
+      "author_id": "rich_daisy612",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343121337/rectangle_large_type_2_fdf6a179c2b02fda3e5d58b0694d7300.png",
+      "published_at": "2026-12-01T13:02:50+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/necf4c6231c07",
+      "title": "🌙 クリスマス、思いっきり楽しもう！！｜ハートフルツリー開幕🎄",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343309410/rectangle_large_type_2_0e7ebb9c78521a0418b72585bfb47520.png",
+      "published_at": "2026-12-01T21:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
     }
   ],
   "sources": [
@@ -298,7 +368,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 25,
+      "items": 32,
       "pages": 1
     },
     {
@@ -307,7 +377,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 6,
+      "items": 12,
       "pages": 1
     },
     {
@@ -778,6 +848,136 @@
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342925778/rectangle_large_type_2_08879d4fef955888e83c92f8f6fb71e9.png",
       "published_at": "",
       "first_seen": "2026-12-01T00:24:57+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/n73be33d37d8f",
+      "title": "samiさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342771094/rectangle_large_type_2_37f6d9e66c15a78cda0bb9b15be7b0b7.png",
+      "published_at": "2026-12-01T12:31:41+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/na5b905e7cad4",
+      "title": "さやきちさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343109076/rectangle_large_type_2_8a20f2b1fe7c2741e98bea9e195ea197.png",
+      "published_at": "2026-12-01T12:30:05+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/ncd3997984b5d",
+      "title": "ウタさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342766689/rectangle_large_type_2_30198bc10b7b2a91de1581adc2e20cb4.png",
+      "published_at": "2026-12-01T12:29:23+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n267ceb8a75b5",
+      "title": "みんなの想いが届きはじめました！｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343237895/rectangle_large_type_2_76b31cefd0f9067e07c91129ff8c0f68.jpg",
+      "published_at": "2026-12-01T17:00:38+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/hono9556/n/nf49e02b5f37c",
+      "title": "クリスマスまでの楽しみが増えました！🎄 ハートフルツリー開幕＆Day100研究報告｜SNS収益化実験Day98",
+      "author": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+      "author_id": "hono9556",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343356243/rectangle_large_type_2_0833b0f6c53ad27c278727fd79673f68.png",
+      "published_at": "2026-12-01T20:52:14+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/rich_daisy612/n/n7415434a8cb6",
+      "title": "11月もありがとう！！大切なnote仲間へ｜ハートフルカード｜ハートフルツリー",
+      "author": "ふるや｜てくてく",
+      "author_id": "rich_daisy612",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343121337/rectangle_large_type_2_fdf6a179c2b02fda3e5d58b0694d7300.png",
+      "published_at": "2026-12-01T13:02:50+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/n73be33d37d8f",
+      "title": "samiさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342771094/rectangle_large_type_2_37f6d9e66c15a78cda0bb9b15be7b0b7.png",
+      "published_at": "2026-12-01T12:31:41+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/na5b905e7cad4",
+      "title": "さやきちさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343109076/rectangle_large_type_2_8a20f2b1fe7c2741e98bea9e195ea197.png",
+      "published_at": "2026-12-01T12:30:05+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/chatgptdake/n/ncd3997984b5d",
+      "title": "ウタさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "まりん｜ChatGPT実践記",
+      "author_id": "chatgptdake",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342766689/rectangle_large_type_2_30198bc10b7b2a91de1581adc2e20cb4.png",
+      "published_at": "2026-12-01T12:29:23+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n267ceb8a75b5",
+      "title": "みんなの想いが届きはじめました！｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343237895/rectangle_large_type_2_76b31cefd0f9067e07c91129ff8c0f68.jpg",
+      "published_at": "2026-12-01T17:00:38+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/hono9556/n/nf49e02b5f37c",
+      "title": "クリスマスまでの楽しみが増えました！🎄 ハートフルツリー開幕＆Day100研究報告｜SNS収益化実験Day98",
+      "author": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+      "author_id": "hono9556",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343356243/rectangle_large_type_2_0833b0f6c53ad27c278727fd79673f68.png",
+      "published_at": "2026-12-01T20:52:14+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/necf4c6231c07",
+      "title": "🌙 クリスマス、思いっきり楽しもう！！｜ハートフルツリー開幕🎄",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343309410/rectangle_large_type_2_0e7ebb9c78521a0418b72585bfb47520.png",
+      "published_at": "2026-12-01T21:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
+    },
+    {
+      "url": "https://note.com/rich_daisy612/n/n7415434a8cb6",
+      "title": "11月もありがとう！！大切なnote仲間へ｜ハートフルカード｜ハートフルツリー",
+      "author": "ふるや｜てくてく",
+      "author_id": "rich_daisy612",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343121337/rectangle_large_type_2_fdf6a179c2b02fda3e5d58b0694d7300.png",
+      "published_at": "2026-12-01T13:02:50+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-01T12:08:51+00:00"
     }
   ]
 }
