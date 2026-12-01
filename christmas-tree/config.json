@@ -58,7 +58,15 @@
       "hashtag": "ハートフルプレゼント"
     }
   ],
-  "manual_articles": [],
+  "manual_articles": [
+    {
+      "project_id": "confession",
+      "url": "https://note.com/uhouho_johnny/n/n1c2ca9e6f2ed",
+      "title": "はじめてのnote│自己紹介│君に好きって伝えたい│ハートフルツリー",
+      "author": "ジョニー",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342925778/rectangle_large_type_2_08879d4fef955888e83c92f8f6fb71e9.png"
+    }
+  ],
   "exclude_urls": [],
   "max_articles": 1000,
   "common_hashtag": "ハートフルツリー",
