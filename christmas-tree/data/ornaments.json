@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:22:01+00:00",
+  "updated_at": "2026-12-01T00:24:57+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -280,6 +280,15 @@
       "published_at": "2026-12-01T07:53:58+09:00",
       "project_id": "letter",
       "first_seen": "2026-11-30T23:20:25+00:00"
+    },
+    {
+      "project_id": "confession",
+      "url": "https://note.com/uhouho_johnny/n/n1c2ca9e6f2ed",
+      "title": "はじめてのnote│自己紹介│君に好きって伝えたい│ハートフルツリー",
+      "author": "ジョニー",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342925778/rectangle_large_type_2_08879d4fef955888e83c92f8f6fb71e9.png",
+      "published_at": "",
+      "first_seen": "2026-12-01T00:24:57+00:00"
     }
   ],
   "sources": [
@@ -760,6 +769,15 @@
       "published_at": "2026-12-01T07:53:58+09:00",
       "project_id": "letter",
       "first_seen": "2026-11-30T23:20:25+00:00"
+    },
+    {
+      "project_id": "confession",
+      "url": "https://note.com/uhouho_johnny/n/n1c2ca9e6f2ed",
+      "title": "はじめてのnote│自己紹介│君に好きって伝えたい│ハートフルツリー",
+      "author": "ジョニー",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/342925778/rectangle_large_type_2_08879d4fef955888e83c92f8f6fb71e9.png",
+      "published_at": "",
+      "first_seen": "2026-12-01T00:24:57+00:00"
     }
   ]
 }
