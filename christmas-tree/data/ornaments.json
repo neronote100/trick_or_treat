@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:22:57+00:00",
+  "updated_at": "2026-12-04T17:23:31+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -709,6 +709,66 @@
       "published_at": "2026-12-04T01:09:21+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-04T08:22:57+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/n01702702b270",
+      "title": "🌙 ハートフルカードを作ってくれた2人｜王子ごっこのデート相手決定",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344699386/rectangle_large_type_2_6d5b06513ea12c77a9496c07e51f0ee0.png",
+      "published_at": "2026-12-04T21:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/mulcombox/n/n5c4857bab079",
+      "title": "愛する人へ感謝を込めて｜ハートフルカード｜ハートフルツリー",
+      "author": "マツリカ｜【変態怪異】",
+      "author_id": "mulcombox",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344693639/rectangle_large_type_2_d78e6b4fdccce73c80ea479ed5e5ef5d.png",
+      "published_at": "2026-12-04T19:55:23+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-04T17:23:30+00:00"
+    },
+    {
+      "url": "https://note.com/fuckdesune/n/nb35e3deff9d4",
+      "title": "【AI漫画】マイクを切って｜君に好きって伝えたい│ハートフルツリー",
+      "author": "なうぇる",
+      "author_id": "fuckdesune",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344801200/rectangle_large_type_2_759d6a6d1966956599b35a26fbe99d3d.png",
+      "published_at": "2026-12-05T00:01:34+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-04T17:23:30+00:00"
+    },
+    {
+      "url": "https://note.com/hono9556/n/nb5cec0a0e477",
+      "title": "あの日の翠、今夜の星｜イルミネーション・冬の星空｜届けないラブレター",
+      "author": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+      "author_id": "hono9556",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344757392/rectangle_large_type_2_a81dfc60c9f4a070d00f996e4cc76bac.png",
+      "published_at": "2026-12-04T22:11:29+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-04T17:23:31+00:00"
+    },
+    {
+      "url": "https://note.com/lovely_parrot515/n/n7bafce37f873",
+      "title": "【まんが】今年こそマッチ売りはお休みで│ハートフルプレゼント│ハートフルツリー【賢者スタン様、ネロ🌙王子様企画】",
+      "author": "夢みる宙二📖小説＆エッセイKindle出版。",
+      "author_id": "lovely_parrot515",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343304783/rectangle_large_type_2_5d7f7619000c55d369c03817ee351c46.png",
+      "published_at": "2026-12-04T19:41:51+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-04T17:23:31+00:00"
+    },
+    {
+      "url": "https://note.com/uhouho_johnny/n/n89df5c7eca54",
+      "title": "想像力に、リミッターはいらない。│ハートフルプレゼント│ハートフルツリー",
+      "author": "ジョニー",
+      "author_id": "uhouho_johnny",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344107533/rectangle_large_type_2_3e9fc0ad70f7846a23f81da6df66c0c0.png",
+      "published_at": "2026-12-04T22:25:25+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-04T17:23:31+00:00"
     }
   ],
   "sources": [
@@ -718,7 +778,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 67,
+      "items": 72,
       "pages": 2
     },
     {
@@ -727,7 +787,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 20,
+      "items": 22,
       "pages": 1
     },
     {
@@ -736,7 +796,7 @@
       "project_id": "confession",
       "tag": "君に好きって伝えたい",
       "ok": true,
-      "items": 16,
+      "items": 18,
       "pages": 1
     },
     {
@@ -745,7 +805,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 11,
+      "items": 12,
       "pages": 1
     },
     {
@@ -754,7 +814,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 9,
+      "items": 11,
       "pages": 1
     }
   ],
@@ -1998,6 +2058,136 @@
       "published_at": "2026-12-04T01:09:21+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-04T08:22:57+00:00"
+    },
+    {
+      "url": "https://note.com/fuckdesune/n/nb35e3deff9d4",
+      "title": "【AI漫画】マイクを切って｜君に好きって伝えたい│ハートフルツリー",
+      "author": "なうぇる",
+      "author_id": "fuckdesune",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344801200/rectangle_large_type_2_759d6a6d1966956599b35a26fbe99d3d.png",
+      "published_at": "2026-12-05T00:01:34+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/hono9556/n/nb5cec0a0e477",
+      "title": "あの日の翠、今夜の星｜イルミネーション・冬の星空｜届けないラブレター",
+      "author": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+      "author_id": "hono9556",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344757392/rectangle_large_type_2_a81dfc60c9f4a070d00f996e4cc76bac.png",
+      "published_at": "2026-12-04T22:11:29+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/lovely_parrot515/n/n7bafce37f873",
+      "title": "【まんが】今年こそマッチ売りはお休みで│ハートフルプレゼント│ハートフルツリー【賢者スタン様、ネロ🌙王子様企画】",
+      "author": "夢みる宙二📖小説＆エッセイKindle出版。",
+      "author_id": "lovely_parrot515",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343304783/rectangle_large_type_2_5d7f7619000c55d369c03817ee351c46.png",
+      "published_at": "2026-12-04T19:41:51+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/mulcombox/n/n5c4857bab079",
+      "title": "愛する人へ感謝を込めて｜ハートフルカード｜ハートフルツリー",
+      "author": "マツリカ｜【変態怪異】",
+      "author_id": "mulcombox",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344693639/rectangle_large_type_2_d78e6b4fdccce73c80ea479ed5e5ef5d.png",
+      "published_at": "2026-12-04T19:55:23+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/n01702702b270",
+      "title": "🌙 ハートフルカードを作ってくれた2人｜王子ごっこのデート相手決定",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344699386/rectangle_large_type_2_6d5b06513ea12c77a9496c07e51f0ee0.png",
+      "published_at": "2026-12-04T21:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/uhouho_johnny/n/n89df5c7eca54",
+      "title": "想像力に、リミッターはいらない。│ハートフルプレゼント│ハートフルツリー",
+      "author": "ジョニー",
+      "author_id": "uhouho_johnny",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344107533/rectangle_large_type_2_3e9fc0ad70f7846a23f81da6df66c0c0.png",
+      "published_at": "2026-12-04T22:25:25+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-04T17:23:29+00:00"
+    },
+    {
+      "url": "https://note.com/mulcombox/n/n5c4857bab079",
+      "title": "愛する人へ感謝を込めて｜ハートフルカード｜ハートフルツリー",
+      "author": "マツリカ｜【変態怪異】",
+      "author_id": "mulcombox",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344693639/rectangle_large_type_2_d78e6b4fdccce73c80ea479ed5e5ef5d.png",
+      "published_at": "2026-12-04T19:55:23+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-04T17:23:30+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/n01702702b270",
+      "title": "🌙 ハートフルカードを作ってくれた2人｜王子ごっこのデート相手決定",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344699386/rectangle_large_type_2_6d5b06513ea12c77a9496c07e51f0ee0.png",
+      "published_at": "2026-12-04T21:00:00+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-04T17:23:30+00:00"
+    },
+    {
+      "url": "https://note.com/fuckdesune/n/nb35e3deff9d4",
+      "title": "【AI漫画】マイクを切って｜君に好きって伝えたい│ハートフルツリー",
+      "author": "なうぇる",
+      "author_id": "fuckdesune",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344801200/rectangle_large_type_2_759d6a6d1966956599b35a26fbe99d3d.png",
+      "published_at": "2026-12-05T00:01:34+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-04T17:23:30+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/n01702702b270",
+      "title": "🌙 ハートフルカードを作ってくれた2人｜王子ごっこのデート相手決定",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344699386/rectangle_large_type_2_6d5b06513ea12c77a9496c07e51f0ee0.png",
+      "published_at": "2026-12-04T21:00:00+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-04T17:23:30+00:00"
+    },
+    {
+      "url": "https://note.com/hono9556/n/nb5cec0a0e477",
+      "title": "あの日の翠、今夜の星｜イルミネーション・冬の星空｜届けないラブレター",
+      "author": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+      "author_id": "hono9556",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344757392/rectangle_large_type_2_a81dfc60c9f4a070d00f996e4cc76bac.png",
+      "published_at": "2026-12-04T22:11:29+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-04T17:23:31+00:00"
+    },
+    {
+      "url": "https://note.com/lovely_parrot515/n/n7bafce37f873",
+      "title": "【まんが】今年こそマッチ売りはお休みで│ハートフルプレゼント│ハートフルツリー【賢者スタン様、ネロ🌙王子様企画】",
+      "author": "夢みる宙二📖小説＆エッセイKindle出版。",
+      "author_id": "lovely_parrot515",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343304783/rectangle_large_type_2_5d7f7619000c55d369c03817ee351c46.png",
+      "published_at": "2026-12-04T19:41:51+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-04T17:23:31+00:00"
+    },
+    {
+      "url": "https://note.com/uhouho_johnny/n/n89df5c7eca54",
+      "title": "想像力に、リミッターはいらない。│ハートフルプレゼント│ハートフルツリー",
+      "author": "ジョニー",
+      "author_id": "uhouho_johnny",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344107533/rectangle_large_type_2_3e9fc0ad70f7846a23f81da6df66c0c0.png",
+      "published_at": "2026-12-04T22:25:25+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-04T17:23:31+00:00"
     }
   ]
 }
