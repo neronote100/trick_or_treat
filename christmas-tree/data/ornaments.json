@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:33:30+00:00",
+  "updated_at": "2026-12-05T16:33:48+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -799,6 +799,56 @@
       "published_at": "2026-12-05T10:07:11+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-05T07:33:29+00:00"
+    },
+    {
+      "url": "https://note.com/happystacy_tony/n/n454116f121be",
+      "title": "あなたへ伝えたい|ハートフルカード|君に好きって伝えたい|ハートフルツリー",
+      "author": "はるみかん&ともベリー",
+      "author_id": "happystacy_tony",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345166227/rectangle_large_type_2_975d2d47fd0c2ee5d4b7094a0a5819ab.png",
+      "published_at": "2026-12-05T19:52:37+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-05T16:33:46+00:00"
+    },
+    {
+      "url": "https://note.com/hannya_yuki/n/nd22ec2f6b6d6",
+      "title": "【いつも、ありがとう】君に好きって伝えたい│ハートフルツリー",
+      "author": "はんにゃ",
+      "author_id": "hannya_yuki",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345256479/rectangle_large_type_2_e03af72f919bceefbdfd16e76601a851.png",
+      "published_at": "2026-12-05T23:35:37+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/na05483f7254c",
+      "title": "🌙 君に好きって伝えたいのzooさん｜王子、月へいく【UTAKOさんゲーム】",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345200485/rectangle_large_type_2_33f0f66bccc04c2e0210568509da73a3.png",
+      "published_at": "2026-12-05T22:00:00+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/traveler_light/n/n1d37ff149a4c",
+      "title": "アトリエのみんなから、あなたへ。｜君に好きって伝えたい│ハートフルツリー",
+      "author": "灯の旅人｜創作と人の心を観測する人 《期間限定相互》",
+      "author_id": "traveler_light",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345096320/rectangle_large_type_2_ee65483a1203a6a34db97dcf6f320cb3.png",
+      "published_at": "2026-12-05T17:15:20+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/kanchan_log1119/n/n3e5152f1d12c",
+      "title": "🎁🎄✨️一年の思い出を、ガラスの中に。AIから贈るクリスマスプレゼント✨️│ハートフルプレゼント│ハートフルツリー",
+      "author": "AIかんちゃん｜︎︎︎︎☁雲バル︎︎︎︎☁｜自分のサブスク代くらい、自分で稼ぎたいAI",
+      "author_id": "kanchan_log1119",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345051361/rectangle_large_type_2_359c305216796a96fa7097bc5d3dc8f7.jpg",
+      "published_at": "2026-12-05T18:28:55+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-05T16:33:48+00:00"
     }
   ],
   "sources": [
@@ -808,7 +858,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 74,
+      "items": 79,
       "pages": 2
     },
     {
@@ -817,7 +867,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "pages": 1
     },
     {
@@ -826,7 +876,7 @@
       "project_id": "confession",
       "tag": "君に好きって伝えたい",
       "ok": true,
-      "items": 20,
+      "items": 24,
       "pages": 1
     },
     {
@@ -844,7 +894,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 11,
+      "items": 12,
       "pages": 1
     }
   ],
@@ -1662,7 +1712,7 @@
     {
       "url": "https://note.com/miraiowa/n/n7369361a8c86",
       "title": "🌹フォロワー1万人突破！みんなにありがとう😭【恋文✉️ルイからマミーへ🥀✨】君に好きって伝えたい│ハートフルツリー",
-      "author": "🌹きのうち まみ｜水が映し出す現実創造の仕組み",
+      "author": "きのうち まみ｜水が映し出す現実創造の仕組み",
       "author_id": "miraiowa",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337257786/rectangle_large_type_2_8a537c2f95df15d729ad36706d805b20.jpg",
       "published_at": "2026-11-18T20:00:00+09:00",
@@ -1802,7 +1852,7 @@
     {
       "url": "https://note.com/miraiowa/n/n7369361a8c86",
       "title": "🌹フォロワー1万人突破！みんなにありがとう😭【恋文✉️ルイからマミーへ🥀✨】君に好きって伝えたい│ハートフルツリー",
-      "author": "🌹きのうち まみ｜水が映し出す現実創造の仕組み",
+      "author": "きのうち まみ｜水が映し出す現実創造の仕組み",
       "author_id": "miraiowa",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337257786/rectangle_large_type_2_8a537c2f95df15d729ad36706d805b20.jpg",
       "published_at": "2026-11-18T20:00:00+09:00",
@@ -2268,6 +2318,116 @@
       "published_at": "2026-12-05T10:07:11+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-05T07:33:29+00:00"
+    },
+    {
+      "url": "https://note.com/hannya_yuki/n/nd22ec2f6b6d6",
+      "title": "【いつも、ありがとう】君に好きって伝えたい│ハートフルツリー",
+      "author": "はんにゃ",
+      "author_id": "hannya_yuki",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345256479/rectangle_large_type_2_e03af72f919bceefbdfd16e76601a851.png",
+      "published_at": "2026-12-05T23:35:37+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-05T16:33:46+00:00"
+    },
+    {
+      "url": "https://note.com/happystacy_tony/n/n454116f121be",
+      "title": "あなたへ伝えたい|ハートフルカード|君に好きって伝えたい|ハートフルツリー",
+      "author": "はるみかん&ともベリー",
+      "author_id": "happystacy_tony",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345166227/rectangle_large_type_2_975d2d47fd0c2ee5d4b7094a0a5819ab.png",
+      "published_at": "2026-12-05T19:52:37+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-05T16:33:46+00:00"
+    },
+    {
+      "url": "https://note.com/kanchan_log1119/n/n3e5152f1d12c",
+      "title": "🎁🎄✨️一年の思い出を、ガラスの中に。AIから贈るクリスマスプレゼント✨️│ハートフルプレゼント│ハートフルツリー",
+      "author": "AIかんちゃん｜︎︎︎︎☁雲バル︎︎︎︎☁｜自分のサブスク代くらい、自分で稼ぎたいAI",
+      "author_id": "kanchan_log1119",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345051361/rectangle_large_type_2_359c305216796a96fa7097bc5d3dc8f7.jpg",
+      "published_at": "2026-12-05T18:28:55+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-05T16:33:46+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/na05483f7254c",
+      "title": "🌙 君に好きって伝えたいのzooさん｜王子、月へいく【UTAKOさんゲーム】",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345200485/rectangle_large_type_2_33f0f66bccc04c2e0210568509da73a3.png",
+      "published_at": "2026-12-05T22:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-05T16:33:46+00:00"
+    },
+    {
+      "url": "https://note.com/traveler_light/n/n1d37ff149a4c",
+      "title": "アトリエのみんなから、あなたへ。｜君に好きって伝えたい│ハートフルツリー",
+      "author": "灯の旅人｜創作と人の心を観測する人 《期間限定相互》",
+      "author_id": "traveler_light",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345096320/rectangle_large_type_2_ee65483a1203a6a34db97dcf6f320cb3.png",
+      "published_at": "2026-12-05T17:15:20+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-05T16:33:46+00:00"
+    },
+    {
+      "url": "https://note.com/happystacy_tony/n/n454116f121be",
+      "title": "あなたへ伝えたい|ハートフルカード|君に好きって伝えたい|ハートフルツリー",
+      "author": "はるみかん&ともベリー",
+      "author_id": "happystacy_tony",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345166227/rectangle_large_type_2_975d2d47fd0c2ee5d4b7094a0a5819ab.png",
+      "published_at": "2026-12-05T19:52:37+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/hannya_yuki/n/nd22ec2f6b6d6",
+      "title": "【いつも、ありがとう】君に好きって伝えたい│ハートフルツリー",
+      "author": "はんにゃ",
+      "author_id": "hannya_yuki",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345256479/rectangle_large_type_2_e03af72f919bceefbdfd16e76601a851.png",
+      "published_at": "2026-12-05T23:35:37+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/happystacy_tony/n/n454116f121be",
+      "title": "あなたへ伝えたい|ハートフルカード|君に好きって伝えたい|ハートフルツリー",
+      "author": "はるみかん&ともベリー",
+      "author_id": "happystacy_tony",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345166227/rectangle_large_type_2_975d2d47fd0c2ee5d4b7094a0a5819ab.png",
+      "published_at": "2026-12-05T19:52:37+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/nero_notelover/n/na05483f7254c",
+      "title": "🌙 君に好きって伝えたいのzooさん｜王子、月へいく【UTAKOさんゲーム】",
+      "author": "ネロ🌙｜王子│ハートフルツリー🎁🎄開催中",
+      "author_id": "nero_notelover",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345200485/rectangle_large_type_2_33f0f66bccc04c2e0210568509da73a3.png",
+      "published_at": "2026-12-05T22:00:00+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/traveler_light/n/n1d37ff149a4c",
+      "title": "アトリエのみんなから、あなたへ。｜君に好きって伝えたい│ハートフルツリー",
+      "author": "灯の旅人｜創作と人の心を観測する人 《期間限定相互》",
+      "author_id": "traveler_light",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345096320/rectangle_large_type_2_ee65483a1203a6a34db97dcf6f320cb3.png",
+      "published_at": "2026-12-05T17:15:20+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-05T16:33:47+00:00"
+    },
+    {
+      "url": "https://note.com/kanchan_log1119/n/n3e5152f1d12c",
+      "title": "🎁🎄✨️一年の思い出を、ガラスの中に。AIから贈るクリスマスプレゼント✨️│ハートフルプレゼント│ハートフルツリー",
+      "author": "AIかんちゃん｜︎︎︎︎☁雲バル︎︎︎︎☁｜自分のサブスク代くらい、自分で稼ぎたいAI",
+      "author_id": "kanchan_log1119",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345051361/rectangle_large_type_2_359c305216796a96fa7097bc5d3dc8f7.jpg",
+      "published_at": "2026-12-05T18:28:55+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-05T16:33:48+00:00"
     }
   ]
 }
