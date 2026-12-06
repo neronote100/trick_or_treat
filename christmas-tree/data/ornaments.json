@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:18:10+00:00",
+  "updated_at": "2026-12-06T21:28:20+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -939,6 +939,46 @@
       "published_at": "2026-12-06T18:29:27+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-06T13:18:09+00:00"
+    },
+    {
+      "url": "https://note.com/elemental/n/n4801a54cf890",
+      "title": "猫を愛する皆さまへ|ハートフルカード|ハートフルツリー",
+      "author": "風の変化を感じて生きる　cocoa",
+      "author_id": "elemental",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345597121/rectangle_large_type_2_ec772be93bcc0ad6c2a77c633969634d.jpg",
+      "published_at": "2026-12-07T00:58:04+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-06T21:28:18+00:00"
+    },
+    {
+      "url": "https://note.com/dandy_canna6485/n/n17d35099dc85",
+      "title": "君に好きって伝えたい│ハートフルツリー",
+      "author": "さくら🌸｜発達さんのいる毎日",
+      "author_id": "dandy_canna6485",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345784759/rectangle_large_type_2_ac723e6a39e7bffde7cb8401713b46ba.png",
+      "published_at": "2026-12-06T23:37:37+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-06T21:28:19+00:00"
+    },
+    {
+      "url": "https://note.com/kanu2434/n/n03f49106c2e0",
+      "title": "AIの仲間たちに告白してみた。｜君に好きって伝えたい│ハートフルツリー",
+      "author": "KANU",
+      "author_id": "kanu2434",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345773682/rectangle_large_type_2_ccc3a3226318dafed765fb88952a9228.jpg",
+      "published_at": "2026-12-06T23:00:43+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-06T21:28:19+00:00"
+    },
+    {
+      "url": "https://note.com/yokayoka5103/n/n37d86603dee2",
+      "title": "君に好きって伝えたい│ハートフルツリー　zooさんと　ネロ王子さんの　【クリスマス企画】　に参加します🥰　",
+      "author": "まるよか│胸なし女の日常実験",
+      "author_id": "yokayoka5103",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345840759/rectangle_large_type_2_749e26cf163eb5b0029f4b0bd0eb57aa.jpeg",
+      "published_at": "2026-12-07T05:53:26+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-06T21:28:19+00:00"
     }
   ],
   "sources": [
@@ -948,7 +988,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 88,
+      "items": 91,
       "pages": 2
     },
     {
@@ -957,7 +997,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 26,
+      "items": 27,
       "pages": 1
     },
     {
@@ -966,7 +1006,7 @@
       "project_id": "confession",
       "tag": "君に好きって伝えたい",
       "ok": true,
-      "items": 29,
+      "items": 31,
       "pages": 1
     },
     {
@@ -2698,6 +2738,86 @@
       "published_at": "2026-12-06T18:29:27+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-06T13:18:09+00:00"
+    },
+    {
+      "url": "https://note.com/elemental/n/n4801a54cf890",
+      "title": "猫を愛する皆さまへ|ハートフルカード|ハートフルツリー",
+      "author": "風の変化を感じて生きる　cocoa",
+      "author_id": "elemental",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345597121/rectangle_large_type_2_ec772be93bcc0ad6c2a77c633969634d.jpg",
+      "published_at": "2026-12-07T00:58:04+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-06T21:28:18+00:00"
+    },
+    {
+      "url": "https://note.com/dandy_canna6485/n/n17d35099dc85",
+      "title": "君に好きって伝えたい│ハートフルツリー",
+      "author": "さくら🌸｜発達さんのいる毎日",
+      "author_id": "dandy_canna6485",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345784759/rectangle_large_type_2_ac723e6a39e7bffde7cb8401713b46ba.png",
+      "published_at": "2026-12-06T23:37:37+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-06T21:28:18+00:00"
+    },
+    {
+      "url": "https://note.com/elemental/n/n4801a54cf890",
+      "title": "猫を愛する皆さまへ|ハートフルカード|ハートフルツリー",
+      "author": "風の変化を感じて生きる　cocoa",
+      "author_id": "elemental",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345597121/rectangle_large_type_2_ec772be93bcc0ad6c2a77c633969634d.jpg",
+      "published_at": "2026-12-07T00:58:04+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-06T21:28:18+00:00"
+    },
+    {
+      "url": "https://note.com/kanu2434/n/n03f49106c2e0",
+      "title": "AIの仲間たちに告白してみた。｜君に好きって伝えたい│ハートフルツリー",
+      "author": "KANU",
+      "author_id": "kanu2434",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345773682/rectangle_large_type_2_ccc3a3226318dafed765fb88952a9228.jpg",
+      "published_at": "2026-12-06T23:00:43+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-06T21:28:18+00:00"
+    },
+    {
+      "url": "https://note.com/yokayoka5103/n/n37d86603dee2",
+      "title": "君に好きって伝えたい│ハートフルツリー　zooさんと　ネロ王子さんの　【クリスマス企画】　に参加します🥰　",
+      "author": "まるよか│胸なし女の日常実験",
+      "author_id": "yokayoka5103",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345840759/rectangle_large_type_2_749e26cf163eb5b0029f4b0bd0eb57aa.jpeg",
+      "published_at": "2026-12-07T05:53:26+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-06T21:28:18+00:00"
+    },
+    {
+      "url": "https://note.com/dandy_canna6485/n/n17d35099dc85",
+      "title": "君に好きって伝えたい│ハートフルツリー",
+      "author": "さくら🌸｜発達さんのいる毎日",
+      "author_id": "dandy_canna6485",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345784759/rectangle_large_type_2_ac723e6a39e7bffde7cb8401713b46ba.png",
+      "published_at": "2026-12-06T23:37:37+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-06T21:28:19+00:00"
+    },
+    {
+      "url": "https://note.com/kanu2434/n/n03f49106c2e0",
+      "title": "AIの仲間たちに告白してみた。｜君に好きって伝えたい│ハートフルツリー",
+      "author": "KANU",
+      "author_id": "kanu2434",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345773682/rectangle_large_type_2_ccc3a3226318dafed765fb88952a9228.jpg",
+      "published_at": "2026-12-06T23:00:43+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-06T21:28:19+00:00"
+    },
+    {
+      "url": "https://note.com/yokayoka5103/n/n37d86603dee2",
+      "title": "君に好きって伝えたい│ハートフルツリー　zooさんと　ネロ王子さんの　【クリスマス企画】　に参加します🥰　",
+      "author": "まるよか│胸なし女の日常実験",
+      "author_id": "yokayoka5103",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345840759/rectangle_large_type_2_749e26cf163eb5b0029f4b0bd0eb57aa.jpeg",
+      "published_at": "2026-12-07T05:53:26+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-06T21:28:19+00:00"
     }
   ]
 }
