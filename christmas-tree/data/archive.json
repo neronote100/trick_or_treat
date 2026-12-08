@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:55:51+00:00",
+  "updated_at": "2026-12-08T14:13:55+00:00",
   "articles": [
     {
       "url": "https://note.com/ai_08creator/n/ne567607116c9",
@@ -254,7 +254,7 @@
     {
       "url": "https://note.com/aging_gracefully/n/n644c29317bf9",
       "title": "Mortalー君が老いていくほど、僕は恋をする ",
-      "author": "あん",
+      "author": "あん｜好きで夢中になれることを",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/326789910/rectangle_large_type_2_b47d578a70bcfb498d5192979bd081f3.png",
       "published_at": "2026-10-22T13:43:30+09:00",
       "project_id": "autumn-reading",
@@ -5590,6 +5590,26 @@
       "published_at": "2026-12-02T07:21:27+09:00",
       "project_id": "prince-play",
       "first_seen": "2026-12-02T10:45:20+00:00"
+    },
+    {
+      "url": "https://note.com/oshikatsu_seaart/n/n80f2ff7f32ad",
+      "title": "【キャラクター着せ替え】衣装「紅藍の月影羽衣」で和装にお着替え｜AIイラスト・プロンプト・オリジナルキャラクター",
+      "author": "OSHIKATSU | じゃじゃ馬SeaArt.AIイラストで初企画🎨✨",
+      "author_id": "oshikatsu_seaart",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346514543/rectangle_large_type_2_432a30f4f7412faf9007af48fb884683.png",
+      "published_at": "2026-12-08T16:03:26+09:00",
+      "project_id": "prince-play",
+      "first_seen": "2026-12-08T14:13:50+00:00"
+    },
+    {
+      "url": "https://note.com/wakamon_manga/n/n6d1e77dbba2d",
+      "title": "大切なライバルの活動休止に思うこと🌙✨️ noteは長く楽しんでほしい",
+      "author": "わかモン＠フォロバ100🌈あなたの日常note応援団✨️",
+      "author_id": "wakamon_manga",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346628379/rectangle_large_type_2_88a408e33d7dea5f825bdbf786aeed47.png",
+      "published_at": "2026-12-08T19:39:48+09:00",
+      "project_id": "prince-play",
+      "first_seen": "2026-12-08T14:13:50+00:00"
     }
   ],
   "sources": [
@@ -5599,7 +5619,7 @@
       "project_id": "prince-play",
       "tag": "王子ごっこ",
       "ok": true,
-      "items": 205,
+      "items": 207,
       "pages": 5
     },
     {
