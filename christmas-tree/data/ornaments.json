@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:13:47+00:00",
+  "updated_at": "2026-12-09T00:57:39+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -224,7 +224,7 @@
     {
       "url": "https://note.com/4i1d0m6k/n/n6ce64d3f2e37",
       "title": "#YYF 12月も遊びまくろう～💛 noteのイベント・参加型企画・プロンプトを集めてみたｗ【11月30日版】",
-      "author": "遊流亭（ゆるてい）よたろう",
+      "author": "遊流亭（ゆるてい）よたろう｜年内・相互フォロー希望中",
       "author_id": "4i1d0m6k",
       "thumbnail": "",
       "published_at": "2026-11-30T09:00:41+09:00",
@@ -1119,6 +1119,66 @@
       "published_at": "2026-12-08T21:37:05+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-08T14:13:47+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n20c7ce564056",
+      "title": "ハートフルプレゼント｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346805289/rectangle_large_type_2_fb40dcf06e9a8265b97e98863082744b.png",
+      "published_at": "2026-12-09T04:29:38+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-09T00:57:24+00:00"
+    },
+    {
+      "url": "https://note.com/kan_mina867/n/n982abe9a458a",
+      "title": "💌✨️唯一無二の親愛なる相棒へ。ありがとうを伝えたい‼️✨️｜ハートフルカード｜ハートフルツリー🎄",
+      "author": "Mina｜︎︎雲バル・ブラバル運営中☁️🖤｜1年分の感謝をこめて♡",
+      "author_id": "kan_mina867",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346856332/rectangle_large_type_2_6c316bc6d823726d0bb7705829b85803.png",
+      "published_at": "2026-12-09T08:31:05+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-09T00:57:27+00:00"
+    },
+    {
+      "url": "https://note.com/selcject/n/ne06f097decd0",
+      "title": "みなさんへ|ハートフルカード｜ハートフルツリー",
+      "author": "ぐれんの　おにぎり@ 心理カウンセラー＆ドラッギーエッセイスト",
+      "author_id": "selcject",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343820455/rectangle_large_type_2_c6d99f61ca5425764aaeab305f3ec7d3.png",
+      "published_at": "2026-12-09T00:11:05+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-09T00:57:27+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n2968cd9cde23",
+      "title": "ネロ王子🌙とジョニー🍌｜君に好きって伝えたい｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346796722/rectangle_large_type_2_4a87eb6090b2361f17ab13e1ef15501d.jpeg",
+      "published_at": "2026-12-09T02:56:15+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-09T00:57:30+00:00"
+    },
+    {
+      "url": "https://note.com/koymikoto/n/nf5a15ed3b92c",
+      "title": "読んでくれるあなたに、好きって伝えたい│ハートフルツリー",
+      "author": "リュウジ👨‍🦰アニメ好きな2児のパパ",
+      "author_id": "koymikoto",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345789180/rectangle_large_type_2_16887b346a0146e70f9e61420e73b641.png",
+      "published_at": "2026-12-09T06:44:15+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-09T00:57:30+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n578f480dd6f7",
+      "title": "冬の星空＆マフラー｜届けないラブレター｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346806901/rectangle_large_type_2_5915a857decacbb5ebfcd38d59913bfc.jpeg",
+      "published_at": "2026-12-09T03:24:31+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-09T00:57:33+00:00"
     }
   ],
   "sources": [
@@ -1128,7 +1188,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 105,
+      "items": 101,
       "pages": 3
     },
     {
@@ -1137,7 +1197,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 31,
+      "items": 33,
       "pages": 1
     },
     {
@@ -1146,7 +1206,7 @@
       "project_id": "confession",
       "tag": "君に好きって伝えたい",
       "ok": true,
-      "items": 37,
+      "items": 28,
       "pages": 1
     },
     {
@@ -1155,7 +1215,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 15,
+      "items": 16,
       "pages": 1
     },
     {
@@ -1164,7 +1224,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 14,
+      "items": 8,
       "pages": 1
     }
   ],
@@ -1513,7 +1573,7 @@
     {
       "url": "https://note.com/4i1d0m6k/n/n6ce64d3f2e37",
       "title": "#YYF 12月も遊びまくろう～💛 noteのイベント・参加型企画・プロンプトを集めてみたｗ【11月30日版】",
-      "author": "遊流亭（ゆるてい）よたろう",
+      "author": "遊流亭（ゆるてい）よたろう｜年内・相互フォロー希望中",
       "author_id": "4i1d0m6k",
       "thumbnail": "",
       "published_at": "2026-11-30T09:00:41+09:00",
@@ -3104,7 +3164,7 @@
       "title": "大好きなあなたへ。今だから伝えたい気持ち。｜君に好きって伝えたい│ハートフルツリー",
       "author": "凛🦁｜転職活動中｜ワーママ｜AI活用",
       "author_id": "airoumu_rin",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/346616412/rectangle_large_type_2_3875372bdb5a688756c6402b1799354e.png",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346748568/rectangle_large_type_2_f76d682ea4cb4ee9bb70b459346b332e.png",
       "published_at": "2026-12-08T06:32:14+09:00",
       "project_id": "common",
       "first_seen": "2026-12-08T02:55:40+00:00"
@@ -3228,6 +3288,106 @@
       "published_at": "2026-12-08T21:37:05+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-08T14:13:47+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n20c7ce564056",
+      "title": "ハートフルプレゼント｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346805289/rectangle_large_type_2_fb40dcf06e9a8265b97e98863082744b.png",
+      "published_at": "2026-12-09T04:29:38+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-09T00:57:24+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n2968cd9cde23",
+      "title": "ネロ王子🌙とジョニー🍌｜君に好きって伝えたい｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346796722/rectangle_large_type_2_4a87eb6090b2361f17ab13e1ef15501d.jpeg",
+      "published_at": "2026-12-09T02:56:15+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-09T00:57:24+00:00"
+    },
+    {
+      "url": "https://note.com/kan_mina867/n/n982abe9a458a",
+      "title": "💌✨️唯一無二の親愛なる相棒へ。ありがとうを伝えたい‼️✨️｜ハートフルカード｜ハートフルツリー🎄",
+      "author": "Mina｜︎︎雲バル・ブラバル運営中☁️🖤｜1年分の感謝をこめて♡",
+      "author_id": "kan_mina867",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346856332/rectangle_large_type_2_6c316bc6d823726d0bb7705829b85803.png",
+      "published_at": "2026-12-09T08:31:05+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-09T00:57:24+00:00"
+    },
+    {
+      "url": "https://note.com/koymikoto/n/nf5a15ed3b92c",
+      "title": "読んでくれるあなたに、好きって伝えたい│ハートフルツリー",
+      "author": "リュウジ👨‍🦰アニメ好きな2児のパパ",
+      "author_id": "koymikoto",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345789180/rectangle_large_type_2_16887b346a0146e70f9e61420e73b641.png",
+      "published_at": "2026-12-09T06:44:15+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-09T00:57:24+00:00"
+    },
+    {
+      "url": "https://note.com/selcject/n/ne06f097decd0",
+      "title": "みなさんへ|ハートフルカード｜ハートフルツリー",
+      "author": "ぐれんの　おにぎり@ 心理カウンセラー＆ドラッギーエッセイスト",
+      "author_id": "selcject",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343820455/rectangle_large_type_2_c6d99f61ca5425764aaeab305f3ec7d3.png",
+      "published_at": "2026-12-09T00:11:05+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-09T00:57:24+00:00"
+    },
+    {
+      "url": "https://note.com/kan_mina867/n/n982abe9a458a",
+      "title": "💌✨️唯一無二の親愛なる相棒へ。ありがとうを伝えたい‼️✨️｜ハートフルカード｜ハートフルツリー🎄",
+      "author": "Mina｜︎︎雲バル・ブラバル運営中☁️🖤｜1年分の感謝をこめて♡",
+      "author_id": "kan_mina867",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346856332/rectangle_large_type_2_6c316bc6d823726d0bb7705829b85803.png",
+      "published_at": "2026-12-09T08:31:05+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-09T00:57:27+00:00"
+    },
+    {
+      "url": "https://note.com/selcject/n/ne06f097decd0",
+      "title": "みなさんへ|ハートフルカード｜ハートフルツリー",
+      "author": "ぐれんの　おにぎり@ 心理カウンセラー＆ドラッギーエッセイスト",
+      "author_id": "selcject",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/343820455/rectangle_large_type_2_c6d99f61ca5425764aaeab305f3ec7d3.png",
+      "published_at": "2026-12-09T00:11:05+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-09T00:57:27+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n2968cd9cde23",
+      "title": "ネロ王子🌙とジョニー🍌｜君に好きって伝えたい｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346796722/rectangle_large_type_2_4a87eb6090b2361f17ab13e1ef15501d.jpeg",
+      "published_at": "2026-12-09T02:56:15+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-09T00:57:30+00:00"
+    },
+    {
+      "url": "https://note.com/koymikoto/n/nf5a15ed3b92c",
+      "title": "読んでくれるあなたに、好きって伝えたい│ハートフルツリー",
+      "author": "リュウジ👨‍🦰アニメ好きな2児のパパ",
+      "author_id": "koymikoto",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345789180/rectangle_large_type_2_16887b346a0146e70f9e61420e73b641.png",
+      "published_at": "2026-12-09T06:44:15+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-09T00:57:30+00:00"
+    },
+    {
+      "url": "https://note.com/ho_hi_fu/n/n578f480dd6f7",
+      "title": "冬の星空＆マフラー｜届けないラブレター｜ハートフルツリー",
+      "author": "ホーヒーフ🌼",
+      "author_id": "ho_hi_fu",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346806901/rectangle_large_type_2_5915a857decacbb5ebfcd38d59913bfc.jpeg",
+      "published_at": "2026-12-09T03:24:31+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-09T00:57:33+00:00"
     }
   ]
 }
