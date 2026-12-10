@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:40:09+00:00",
+  "updated_at": "2026-12-10T03:37:06+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1239,6 +1239,16 @@
       "published_at": "2026-12-09T04:29:38+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-09T12:40:09+00:00"
+    },
+    {
+      "url": "https://note.com/magic_raven4423/n/neeea9e87ffa8",
+      "title": "バーバリーマフラーの高森さん⛄️｜マフラー｜届けないラブレター",
+      "author": "こころの舞台裏作家｜しゅうぽん",
+      "author_id": "magic_raven4423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347363860/rectangle_large_type_2_20be332cb18f35927bcf935b99cffe7c.png",
+      "published_at": "2026-12-10T08:30:00+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-10T03:37:05+00:00"
     }
   ],
   "sources": [
@@ -1248,7 +1258,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 115,
+      "items": 116,
       "pages": 3
     },
     {
@@ -1275,7 +1285,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 17,
+      "items": 18,
       "pages": 1
     },
     {
@@ -3578,6 +3588,26 @@
       "published_at": "2026-12-09T04:29:38+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-09T12:40:09+00:00"
+    },
+    {
+      "url": "https://note.com/magic_raven4423/n/neeea9e87ffa8",
+      "title": "バーバリーマフラーの高森さん⛄️｜マフラー｜届けないラブレター",
+      "author": "こころの舞台裏作家｜しゅうぽん",
+      "author_id": "magic_raven4423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347363860/rectangle_large_type_2_20be332cb18f35927bcf935b99cffe7c.png",
+      "published_at": "2026-12-10T08:30:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-10T03:37:03+00:00"
+    },
+    {
+      "url": "https://note.com/magic_raven4423/n/neeea9e87ffa8",
+      "title": "バーバリーマフラーの高森さん⛄️｜マフラー｜届けないラブレター",
+      "author": "こころの舞台裏作家｜しゅうぽん",
+      "author_id": "magic_raven4423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347363860/rectangle_large_type_2_20be332cb18f35927bcf935b99cffe7c.png",
+      "published_at": "2026-12-10T08:30:00+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-10T03:37:05+00:00"
     }
   ]
 }
