@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:37:06+00:00",
+  "updated_at": "2026-12-10T18:53:03+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1249,6 +1249,16 @@
       "published_at": "2026-12-10T08:30:00+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-10T03:37:05+00:00"
+    },
+    {
+      "url": "https://note.com/open_tulip9172/n/n2fa9ee202c80",
+      "title": "見上げるキミ|冬の星空|届けないラブレター",
+      "author": "ミノリ・グルーヴ@Minoriからの転生",
+      "author_id": "open_tulip9172",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347599344/rectangle_large_type_2_9f956d60091393d81da7a345cae05f86.jpg",
+      "published_at": "2026-12-10T19:44:28+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-10T18:53:02+00:00"
     }
   ],
   "sources": [
@@ -1258,7 +1268,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 116,
+      "items": 117,
       "pages": 3
     },
     {
@@ -1285,7 +1295,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 18,
+      "items": 19,
       "pages": 1
     },
     {
@@ -3608,6 +3618,26 @@
       "published_at": "2026-12-10T08:30:00+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-10T03:37:05+00:00"
+    },
+    {
+      "url": "https://note.com/open_tulip9172/n/n2fa9ee202c80",
+      "title": "見上げるキミ|冬の星空|届けないラブレター",
+      "author": "ミノリ・グルーヴ@Minoriからの転生",
+      "author_id": "open_tulip9172",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347599344/rectangle_large_type_2_9f956d60091393d81da7a345cae05f86.jpg",
+      "published_at": "2026-12-10T19:44:28+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-10T18:53:01+00:00"
+    },
+    {
+      "url": "https://note.com/open_tulip9172/n/n2fa9ee202c80",
+      "title": "見上げるキミ|冬の星空|届けないラブレター",
+      "author": "ミノリ・グルーヴ@Minoriからの転生",
+      "author_id": "open_tulip9172",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347599344/rectangle_large_type_2_9f956d60091393d81da7a345cae05f86.jpg",
+      "published_at": "2026-12-10T19:44:28+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-10T18:53:02+00:00"
     }
   ]
 }
