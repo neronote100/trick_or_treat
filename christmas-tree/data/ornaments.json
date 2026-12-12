@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:51:27+00:00",
+  "updated_at": "2026-12-12T17:59:06+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1399,6 +1399,36 @@
       "published_at": "2026-12-12T07:18:33+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-12T02:51:27+00:00"
+    },
+    {
+      "url": "https://note.com/magic_raven4423/n/n687a48d11239",
+      "title": "漫画版バーバリーマフラーの高森さん⛄️｜マフラー｜届けないラブレター　　　　　　　　　　　　　",
+      "author": "こころの舞台裏作家｜しゅうぽん",
+      "author_id": "magic_raven4423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348238854/rectangle_large_type_2_8ef0247af6ef36a74ef2d8e02fbc61fa.png",
+      "published_at": "2026-12-12T14:39:20+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-12T17:59:05+00:00"
+    },
+    {
+      "url": "https://note.com/open_tulip9172/n/nd942388d600c",
+      "title": "展望台|イルミネーション|届けないラブレター",
+      "author": "ミノリ・グルーヴ@Minoriからの転生",
+      "author_id": "open_tulip9172",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348644813/rectangle_large_type_2_db67e94c234cca93975f3aced93aabfd.jpg",
+      "published_at": "2026-12-12T21:27:49+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-12T17:59:05+00:00"
+    },
+    {
+      "url": "https://note.com/tenkai_notes/n/n911f2432bd45",
+      "title": "白紙のまま渡すラブレター",
+      "author": "天界記録",
+      "author_id": "tenkai_notes",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348408818/rectangle_large_type_2_dd00cf6ee910d00ec7ca5f65abd90fdc.jpg",
+      "published_at": "2026-12-12T12:12:06+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-12T17:59:05+00:00"
     }
   ],
   "sources": [
@@ -1408,7 +1438,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 128,
+      "items": 131,
       "pages": 3
     },
     {
@@ -1435,7 +1465,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 24,
+      "items": 27,
       "pages": 1
     },
     {
@@ -4038,6 +4068,66 @@
       "published_at": "2026-12-12T07:18:33+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-12T02:51:27+00:00"
+    },
+    {
+      "url": "https://note.com/magic_raven4423/n/n687a48d11239",
+      "title": "漫画版バーバリーマフラーの高森さん⛄️｜マフラー｜届けないラブレター　　　　　　　　　　　　　",
+      "author": "こころの舞台裏作家｜しゅうぽん",
+      "author_id": "magic_raven4423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348238854/rectangle_large_type_2_8ef0247af6ef36a74ef2d8e02fbc61fa.png",
+      "published_at": "2026-12-12T14:39:20+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-12T17:59:03+00:00"
+    },
+    {
+      "url": "https://note.com/open_tulip9172/n/nd942388d600c",
+      "title": "展望台|イルミネーション|届けないラブレター",
+      "author": "ミノリ・グルーヴ@Minoriからの転生",
+      "author_id": "open_tulip9172",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348644813/rectangle_large_type_2_db67e94c234cca93975f3aced93aabfd.jpg",
+      "published_at": "2026-12-12T21:27:49+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-12T17:59:03+00:00"
+    },
+    {
+      "url": "https://note.com/tenkai_notes/n/n911f2432bd45",
+      "title": "白紙のまま渡すラブレター",
+      "author": "天界記録",
+      "author_id": "tenkai_notes",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348408818/rectangle_large_type_2_dd00cf6ee910d00ec7ca5f65abd90fdc.jpg",
+      "published_at": "2026-12-12T12:12:06+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-12T17:59:03+00:00"
+    },
+    {
+      "url": "https://note.com/magic_raven4423/n/n687a48d11239",
+      "title": "漫画版バーバリーマフラーの高森さん⛄️｜マフラー｜届けないラブレター　　　　　　　　　　　　　",
+      "author": "こころの舞台裏作家｜しゅうぽん",
+      "author_id": "magic_raven4423",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348238854/rectangle_large_type_2_8ef0247af6ef36a74ef2d8e02fbc61fa.png",
+      "published_at": "2026-12-12T14:39:20+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-12T17:59:05+00:00"
+    },
+    {
+      "url": "https://note.com/open_tulip9172/n/nd942388d600c",
+      "title": "展望台|イルミネーション|届けないラブレター",
+      "author": "ミノリ・グルーヴ@Minoriからの転生",
+      "author_id": "open_tulip9172",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348644813/rectangle_large_type_2_db67e94c234cca93975f3aced93aabfd.jpg",
+      "published_at": "2026-12-12T21:27:49+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-12T17:59:05+00:00"
+    },
+    {
+      "url": "https://note.com/tenkai_notes/n/n911f2432bd45",
+      "title": "白紙のまま渡すラブレター",
+      "author": "天界記録",
+      "author_id": "tenkai_notes",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348408818/rectangle_large_type_2_dd00cf6ee910d00ec7ca5f65abd90fdc.jpg",
+      "published_at": "2026-12-12T12:12:06+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-12T17:59:05+00:00"
     }
   ]
 }
