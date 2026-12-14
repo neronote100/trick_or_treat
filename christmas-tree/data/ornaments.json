@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:05:54+00:00",
+  "updated_at": "2026-12-14T10:39:45+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -433,7 +433,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n41147f6fdb40",
       "title": "『星空のイルミネーション』｜冬の星空・イルミネーション｜届けないラブレター｜SeaArt.AI・AIイラスト",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343488438/rectangle_large_type_2_4493dd6db24a5101397aa205f5d85857.png",
       "published_at": "2026-12-02T09:41:36+09:00",
@@ -683,7 +683,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/nb6f99f564c74",
       "title": "NiziU 6th Anniversary  推しと私の記念日｜君に好きって伝えたい｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344375837/rectangle_large_type_2_edc57c8e982d60650acc0f33db5deff4.png",
       "published_at": "2026-12-04T01:21:17+09:00",
@@ -1003,7 +1003,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n8b2e4d5713ab",
       "title": "【クリスマスカード】感謝を届けたい、王子様🌙へ｜ハートフルカード｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/346119942/rectangle_large_type_2_31e46396b30c481d06098c7f6350e6bf.jpg",
       "published_at": "2026-12-07T18:39:05+09:00",
@@ -1113,7 +1113,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n4630a10e60af",
       "title": "【2026クリスマスプレゼント】素敵なnoteクリエイターさんの必須アイテム｜ハートフルプレゼント｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/346692514/rectangle_large_type_2_dd5b662478b4561b23f8944c177f0282.jpg",
       "published_at": "2026-12-08T21:37:05+09:00",
@@ -1449,6 +1449,36 @@
       "published_at": "2026-12-14T06:42:38+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-13T23:05:54+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n0f25977b1606",
+      "title": "右手の親指から、物語のあの子まで。カードを書いてくれてありがとう！｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349440846/rectangle_large_type_2_0bdcd239345f6cf58e93fe62a99a57f5.jpg",
+      "published_at": "2026-12-14T17:30:00+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-14T10:39:43+00:00"
+    },
+    {
+      "url": "https://note.com/good_ixia6698/n/n6ac54ec7e667",
+      "title": "【クリスマス企画🎄】届けないラブレター｜ハートフルツリー｜第3週「クリスマス」",
+      "author": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+      "author_id": "good_ixia6698",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349545341/rectangle_large_type_2_cb7d27f750bac7cebfc92ec15d247941.jpg",
+      "published_at": "2026-12-14T16:32:14+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-14T10:39:44+00:00"
+    },
+    {
+      "url": "https://note.com/late_mugi6/n/nb409a830f8a8",
+      "title": "第3週目のお題発表🎄🩷届けないラブレター｜ハートフルツリー",
+      "author": "らて｜ハートフルツリー開催中🎄🎀",
+      "author_id": "late_mugi6",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349565470/rectangle_large_type_2_bc187178fe66d1762da5574c9ef1db1d.jpg",
+      "published_at": "2026-12-14T17:07:40+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-14T10:39:44+00:00"
     }
   ],
   "sources": [
@@ -1458,7 +1488,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 132,
+      "items": 135,
       "pages": 3
     },
     {
@@ -1467,7 +1497,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 39,
+      "items": 40,
       "pages": 1
     },
     {
@@ -1485,7 +1515,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 28,
+      "items": 30,
       "pages": 1
     },
     {
@@ -2112,7 +2142,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n41147f6fdb40",
       "title": "『星空のイルミネーション』｜冬の星空・イルミネーション｜届けないラブレター｜SeaArt.AI・AIイラスト",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343488438/rectangle_large_type_2_4493dd6db24a5101397aa205f5d85857.png",
       "published_at": "2026-12-02T09:41:36+09:00",
@@ -2192,7 +2222,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n41147f6fdb40",
       "title": "『星空のイルミネーション』｜冬の星空・イルミネーション｜届けないラブレター｜SeaArt.AI・AIイラスト",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343488438/rectangle_large_type_2_4493dd6db24a5101397aa205f5d85857.png",
       "published_at": "2026-12-02T09:41:36+09:00",
@@ -2632,7 +2662,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/nb6f99f564c74",
       "title": "NiziU 6th Anniversary  推しと私の記念日｜君に好きって伝えたい｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344375837/rectangle_large_type_2_edc57c8e982d60650acc0f33db5deff4.png",
       "published_at": "2026-12-04T01:21:17+09:00",
@@ -2712,7 +2742,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/nb6f99f564c74",
       "title": "NiziU 6th Anniversary  推しと私の記念日｜君に好きって伝えたい｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344375837/rectangle_large_type_2_edc57c8e982d60650acc0f33db5deff4.png",
       "published_at": "2026-12-04T01:21:17+09:00",
@@ -3312,7 +3342,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n8b2e4d5713ab",
       "title": "【クリスマスカード】感謝を届けたい、王子様🌙へ｜ハートフルカード｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/346119942/rectangle_large_type_2_31e46396b30c481d06098c7f6350e6bf.jpg",
       "published_at": "2026-12-07T18:39:05+09:00",
@@ -3372,7 +3402,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n8b2e4d5713ab",
       "title": "【クリスマスカード】感謝を届けたい、王子様🌙へ｜ハートフルカード｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/346119942/rectangle_large_type_2_31e46396b30c481d06098c7f6350e6bf.jpg",
       "published_at": "2026-12-07T18:39:05+09:00",
@@ -3522,7 +3552,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n4630a10e60af",
       "title": "【2026クリスマスプレゼント】素敵なnoteクリエイターさんの必須アイテム｜ハートフルプレゼント｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/346692514/rectangle_large_type_2_dd5b662478b4561b23f8944c177f0282.jpg",
       "published_at": "2026-12-08T21:37:05+09:00",
@@ -3552,7 +3582,7 @@
     {
       "url": "https://note.com/oshikatsu_seaart/n/n4630a10e60af",
       "title": "【2026クリスマスプレゼント】素敵なnoteクリエイターさんの必須アイテム｜ハートフルプレゼント｜ハートフルツリー",
-      "author": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
+      "author": "OSHIKATSU | 🐎SeaArt.AIで創作🎨✨",
       "author_id": "oshikatsu_seaart",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/346692514/rectangle_large_type_2_dd5b662478b4561b23f8944c177f0282.jpg",
       "published_at": "2026-12-08T21:37:05+09:00",
@@ -4198,6 +4228,66 @@
       "published_at": "2026-12-14T06:42:38+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-13T23:05:54+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n0f25977b1606",
+      "title": "右手の親指から、物語のあの子まで。カードを書いてくれてありがとう！｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349440846/rectangle_large_type_2_0bdcd239345f6cf58e93fe62a99a57f5.jpg",
+      "published_at": "2026-12-14T17:30:00+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-14T10:39:43+00:00"
+    },
+    {
+      "url": "https://note.com/good_ixia6698/n/n6ac54ec7e667",
+      "title": "【クリスマス企画🎄】届けないラブレター｜ハートフルツリー｜第3週「クリスマス」",
+      "author": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+      "author_id": "good_ixia6698",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349545341/rectangle_large_type_2_cb7d27f750bac7cebfc92ec15d247941.jpg",
+      "published_at": "2026-12-14T16:32:14+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-14T10:39:43+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n0f25977b1606",
+      "title": "右手の親指から、物語のあの子まで。カードを書いてくれてありがとう！｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349440846/rectangle_large_type_2_0bdcd239345f6cf58e93fe62a99a57f5.jpg",
+      "published_at": "2026-12-14T17:30:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-14T10:39:43+00:00"
+    },
+    {
+      "url": "https://note.com/late_mugi6/n/nb409a830f8a8",
+      "title": "第3週目のお題発表🎄🩷届けないラブレター｜ハートフルツリー",
+      "author": "らて｜ハートフルツリー開催中🎄🎀",
+      "author_id": "late_mugi6",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349565470/rectangle_large_type_2_bc187178fe66d1762da5574c9ef1db1d.jpg",
+      "published_at": "2026-12-14T17:07:40+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-14T10:39:43+00:00"
+    },
+    {
+      "url": "https://note.com/good_ixia6698/n/n6ac54ec7e667",
+      "title": "【クリスマス企画🎄】届けないラブレター｜ハートフルツリー｜第3週「クリスマス」",
+      "author": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+      "author_id": "good_ixia6698",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349545341/rectangle_large_type_2_cb7d27f750bac7cebfc92ec15d247941.jpg",
+      "published_at": "2026-12-14T16:32:14+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-14T10:39:44+00:00"
+    },
+    {
+      "url": "https://note.com/late_mugi6/n/nb409a830f8a8",
+      "title": "第3週目のお題発表🎄🩷届けないラブレター｜ハートフルツリー",
+      "author": "らて｜ハートフルツリー開催中🎄🎀",
+      "author_id": "late_mugi6",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349565470/rectangle_large_type_2_bc187178fe66d1762da5574c9ef1db1d.jpg",
+      "published_at": "2026-12-14T17:07:40+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-14T10:39:44+00:00"
     }
   ]
 }
