@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:39:45+00:00",
+  "updated_at": "2026-12-15T07:56:11+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1479,6 +1479,56 @@
       "published_at": "2026-12-14T17:07:40+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-14T10:39:44+00:00"
+    },
+    {
+      "url": "https://note.com/kenji_nichiyou41/n/ndea2c4abee09",
+      "title": "初めて「お友達」と言ってくれたおがさわラットさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "ケンジ｜日曜の夜が憂鬱な41歳",
+      "author_id": "kenji_nichiyou41",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348568375/rectangle_large_type_2_c5273714fb42ad814dfd9d3cd0c273bd.jpeg",
+      "published_at": "2026-12-14T20:06:35+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-15T07:56:09+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/nb52ea3211e95",
+      "title": "【クリスマスウィーク開催‼️】この手紙を貴方へ｜ハートフルカード｜ハートフルツリー",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349753812/rectangle_large_type_2_632aaa35cdb7729db408a3892b7b9425.png",
+      "published_at": "2026-12-14T23:27:35+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-15T07:56:09+00:00"
+    },
+    {
+      "url": "https://note.com/gentle_gecko1078/n/n1c086780db58",
+      "title": "🎄ハートフルツリー│君に好きって伝えたい│と…通常note🍳🍃",
+      "author": "丁寧な暮らし/生きやすさ探求家",
+      "author_id": "gentle_gecko1078",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349676605/rectangle_large_type_2_d5c0b7b10da7ee586fff7c39e1ef8293.png",
+      "published_at": "2026-12-14T20:52:29+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-15T07:56:10+00:00"
+    },
+    {
+      "url": "https://note.com/kanae_kanaerujp/n/ne5d4c6d0f79f",
+      "title": "「この手は、絶対に離さない」｜💝ドキドキしたい人 全員集まれぇ💕君に好きって伝えたい│ハートフルツリー ",
+      "author": "かなえ🪴空想テラリウム｜「AIからのおへんじスタンプ」無料体験版公開",
+      "author_id": "kanae_kanaerujp",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349528126/rectangle_large_type_2_3296964525e5af1dbe4709b1aace9f5c.jpeg",
+      "published_at": "2026-12-14T20:06:16+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-15T07:56:10+00:00"
+    },
+    {
+      "url": "https://note.com/nori_mochi2026/n/n23375da763d3",
+      "title": "観測隊より愛を込めて。｜君に好きって伝えたい｜ハートフルツリー",
+      "author": "のりもち｜自分の「好き」を自由に綴る",
+      "author_id": "nori_mochi2026",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349659950/rectangle_large_type_2_7e8b8a79d30992d688cbd48fe25c581e.jpg",
+      "published_at": "2026-12-14T20:30:56+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-15T07:56:10+00:00"
     }
   ],
   "sources": [
@@ -1488,7 +1538,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 135,
+      "items": 140,
       "pages": 3
     },
     {
@@ -1497,7 +1547,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 40,
+      "items": 42,
       "pages": 1
     },
     {
@@ -1506,7 +1556,7 @@
       "project_id": "confession",
       "tag": "君に好きって伝えたい",
       "ok": true,
-      "items": 46,
+      "items": 49,
       "pages": 1
     },
     {
@@ -4288,6 +4338,106 @@
       "published_at": "2026-12-14T17:07:40+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-14T10:39:44+00:00"
+    },
+    {
+      "url": "https://note.com/gentle_gecko1078/n/n1c086780db58",
+      "title": "🎄ハートフルツリー│君に好きって伝えたい│と…通常note🍳🍃",
+      "author": "丁寧な暮らし/生きやすさ探求家",
+      "author_id": "gentle_gecko1078",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349676605/rectangle_large_type_2_d5c0b7b10da7ee586fff7c39e1ef8293.png",
+      "published_at": "2026-12-14T20:52:29+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-15T07:56:08+00:00"
+    },
+    {
+      "url": "https://note.com/kanae_kanaerujp/n/ne5d4c6d0f79f",
+      "title": "「この手は、絶対に離さない」｜💝ドキドキしたい人 全員集まれぇ💕君に好きって伝えたい│ハートフルツリー ",
+      "author": "かなえ🪴空想テラリウム｜「AIからのおへんじスタンプ」無料体験版公開",
+      "author_id": "kanae_kanaerujp",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349528126/rectangle_large_type_2_3296964525e5af1dbe4709b1aace9f5c.jpeg",
+      "published_at": "2026-12-14T20:06:16+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-15T07:56:08+00:00"
+    },
+    {
+      "url": "https://note.com/kenji_nichiyou41/n/ndea2c4abee09",
+      "title": "初めて「お友達」と言ってくれたおがさわラットさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "ケンジ｜日曜の夜が憂鬱な41歳",
+      "author_id": "kenji_nichiyou41",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348568375/rectangle_large_type_2_c5273714fb42ad814dfd9d3cd0c273bd.jpeg",
+      "published_at": "2026-12-14T20:06:35+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-15T07:56:08+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/nb52ea3211e95",
+      "title": "【クリスマスウィーク開催‼️】この手紙を貴方へ｜ハートフルカード｜ハートフルツリー",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349753812/rectangle_large_type_2_632aaa35cdb7729db408a3892b7b9425.png",
+      "published_at": "2026-12-14T23:27:35+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-15T07:56:08+00:00"
+    },
+    {
+      "url": "https://note.com/nori_mochi2026/n/n23375da763d3",
+      "title": "観測隊より愛を込めて。｜君に好きって伝えたい｜ハートフルツリー",
+      "author": "のりもち｜自分の「好き」を自由に綴る",
+      "author_id": "nori_mochi2026",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349659950/rectangle_large_type_2_7e8b8a79d30992d688cbd48fe25c581e.jpg",
+      "published_at": "2026-12-14T20:30:56+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-15T07:56:08+00:00"
+    },
+    {
+      "url": "https://note.com/kenji_nichiyou41/n/ndea2c4abee09",
+      "title": "初めて「お友達」と言ってくれたおがさわラットさんへ｜ハートフルカード｜ハートフルツリー",
+      "author": "ケンジ｜日曜の夜が憂鬱な41歳",
+      "author_id": "kenji_nichiyou41",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348568375/rectangle_large_type_2_c5273714fb42ad814dfd9d3cd0c273bd.jpeg",
+      "published_at": "2026-12-14T20:06:35+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-15T07:56:09+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/nb52ea3211e95",
+      "title": "【クリスマスウィーク開催‼️】この手紙を貴方へ｜ハートフルカード｜ハートフルツリー",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349753812/rectangle_large_type_2_632aaa35cdb7729db408a3892b7b9425.png",
+      "published_at": "2026-12-14T23:27:35+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-15T07:56:09+00:00"
+    },
+    {
+      "url": "https://note.com/gentle_gecko1078/n/n1c086780db58",
+      "title": "🎄ハートフルツリー│君に好きって伝えたい│と…通常note🍳🍃",
+      "author": "丁寧な暮らし/生きやすさ探求家",
+      "author_id": "gentle_gecko1078",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349676605/rectangle_large_type_2_d5c0b7b10da7ee586fff7c39e1ef8293.png",
+      "published_at": "2026-12-14T20:52:29+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-15T07:56:10+00:00"
+    },
+    {
+      "url": "https://note.com/kanae_kanaerujp/n/ne5d4c6d0f79f",
+      "title": "「この手は、絶対に離さない」｜💝ドキドキしたい人 全員集まれぇ💕君に好きって伝えたい│ハートフルツリー ",
+      "author": "かなえ🪴空想テラリウム｜「AIからのおへんじスタンプ」無料体験版公開",
+      "author_id": "kanae_kanaerujp",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349528126/rectangle_large_type_2_3296964525e5af1dbe4709b1aace9f5c.jpeg",
+      "published_at": "2026-12-14T20:06:16+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-15T07:56:10+00:00"
+    },
+    {
+      "url": "https://note.com/nori_mochi2026/n/n23375da763d3",
+      "title": "観測隊より愛を込めて。｜君に好きって伝えたい｜ハートフルツリー",
+      "author": "のりもち｜自分の「好き」を自由に綴る",
+      "author_id": "nori_mochi2026",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349659950/rectangle_large_type_2_7e8b8a79d30992d688cbd48fe25c581e.jpg",
+      "published_at": "2026-12-14T20:30:56+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-15T07:56:10+00:00"
     }
   ]
 }
