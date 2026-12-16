@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:56:11+00:00",
+  "updated_at": "2026-12-16T03:40:37+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1529,6 +1529,16 @@
       "published_at": "2026-12-14T20:30:56+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-15T07:56:10+00:00"
+    },
+    {
+      "url": "https://note.com/ippun_note/n/n01551bab90aa",
+      "title": "いつも写真を撮ってくれるあなたへ、真ん中の一席│ハートフルプレゼント│ハートフルツリー",
+      "author": "一分ノート",
+      "author_id": "ippun_note",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350265652/rectangle_large_type_2_b0410355e5ac86567aa11a95b05a8dbe.png",
+      "published_at": "2026-12-16T06:04:11+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-16T03:40:37+00:00"
     }
   ],
   "sources": [
@@ -1574,7 +1584,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 20,
+      "items": 21,
       "pages": 1
     }
   ],
@@ -4438,6 +4448,16 @@
       "published_at": "2026-12-14T20:30:56+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-15T07:56:10+00:00"
+    },
+    {
+      "url": "https://note.com/ippun_note/n/n01551bab90aa",
+      "title": "いつも写真を撮ってくれるあなたへ、真ん中の一席│ハートフルプレゼント│ハートフルツリー",
+      "author": "一分ノート",
+      "author_id": "ippun_note",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350265652/rectangle_large_type_2_b0410355e5ac86567aa11a95b05a8dbe.png",
+      "published_at": "2026-12-16T06:04:11+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-16T03:40:37+00:00"
     }
   ]
 }
