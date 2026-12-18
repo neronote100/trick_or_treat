@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:07:40+00:00",
+  "updated_at": "2026-12-18T11:11:46+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1629,6 +1629,16 @@
       "published_at": "2026-12-18T11:05:39+09:00",
       "project_id": "common",
       "first_seen": "2026-12-18T05:07:38+00:00"
+    },
+    {
+      "url": "https://note.com/hitoyume_note/n/nfcdbd43951cb",
+      "title": "ご縁をいただいた皆さんへ｜ハートフルカード💌ハートフルツリー🎄",
+      "author": "hitoyume＠未経験からWebライターに",
+      "author_id": "hitoyume_note",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349215103/rectangle_large_type_2_c52eafc122dfa4e8e70628e57d6f5bdb.png",
+      "published_at": "2026-12-18T17:00:04+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-18T11:11:43+00:00"
     }
   ],
   "sources": [
@@ -1638,7 +1648,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 149,
+      "items": 150,
       "pages": 4
     },
     {
@@ -1647,7 +1657,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 47,
+      "items": 48,
       "pages": 1
     },
     {
@@ -1665,7 +1675,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 31,
+      "items": 32,
       "pages": 1
     },
     {
@@ -4738,6 +4748,36 @@
       "published_at": "2026-12-18T11:05:39+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-18T05:07:39+00:00"
+    },
+    {
+      "url": "https://note.com/hitoyume_note/n/nfcdbd43951cb",
+      "title": "ご縁をいただいた皆さんへ｜ハートフルカード💌ハートフルツリー🎄",
+      "author": "hitoyume＠未経験からWebライターに",
+      "author_id": "hitoyume_note",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349215103/rectangle_large_type_2_c52eafc122dfa4e8e70628e57d6f5bdb.png",
+      "published_at": "2026-12-18T17:00:04+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-18T11:11:43+00:00"
+    },
+    {
+      "url": "https://note.com/hitoyume_note/n/nfcdbd43951cb",
+      "title": "ご縁をいただいた皆さんへ｜ハートフルカード💌ハートフルツリー🎄",
+      "author": "hitoyume＠未経験からWebライターに",
+      "author_id": "hitoyume_note",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349215103/rectangle_large_type_2_c52eafc122dfa4e8e70628e57d6f5bdb.png",
+      "published_at": "2026-12-18T17:00:04+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-18T11:11:44+00:00"
+    },
+    {
+      "url": "https://note.com/hitoyume_note/n/nfcdbd43951cb",
+      "title": "ご縁をいただいた皆さんへ｜ハートフルカード💌ハートフルツリー🎄",
+      "author": "hitoyume＠未経験からWebライターに",
+      "author_id": "hitoyume_note",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349215103/rectangle_large_type_2_c52eafc122dfa4e8e70628e57d6f5bdb.png",
+      "published_at": "2026-12-18T17:00:04+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-18T11:11:45+00:00"
     }
   ]
 }
