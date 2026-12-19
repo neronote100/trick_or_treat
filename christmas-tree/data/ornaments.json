@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:05:13+00:00",
+  "updated_at": "2026-12-19T00:23:00+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1639,6 +1639,16 @@
       "published_at": "2026-12-18T17:00:04+09:00",
       "project_id": "common",
       "first_seen": "2026-12-18T11:11:43+00:00"
+    },
+    {
+      "url": "https://note.com/modern_broom3378/n/nef2e44f0f969",
+      "title": "【思い出の一曲】音楽と青春と黒歴史。そして、君の歌声。。",
+      "author": "柚木崎",
+      "author_id": "modern_broom3378",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351837754/rectangle_large_type_2_a99d72e4cc35ca46d3485891e60f0837.png",
+      "published_at": "2026-12-19T08:32:58+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-19T00:22:59+00:00"
     }
   ],
   "sources": [
@@ -1648,7 +1658,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 150,
+      "items": 151,
       "pages": 4
     },
     {
@@ -1675,7 +1685,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 32,
+      "items": 33,
       "pages": 1
     },
     {
@@ -4778,6 +4788,26 @@
       "published_at": "2026-12-18T17:00:04+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-18T11:11:45+00:00"
+    },
+    {
+      "url": "https://note.com/modern_broom3378/n/nef2e44f0f969",
+      "title": "【思い出の一曲】音楽と青春と黒歴史。そして、君の歌声。。",
+      "author": "柚木崎",
+      "author_id": "modern_broom3378",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351837754/rectangle_large_type_2_a99d72e4cc35ca46d3485891e60f0837.png",
+      "published_at": "2026-12-19T08:32:58+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-19T00:22:57+00:00"
+    },
+    {
+      "url": "https://note.com/modern_broom3378/n/nef2e44f0f969",
+      "title": "【思い出の一曲】音楽と青春と黒歴史。そして、君の歌声。。",
+      "author": "柚木崎",
+      "author_id": "modern_broom3378",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351837754/rectangle_large_type_2_a99d72e4cc35ca46d3485891e60f0837.png",
+      "published_at": "2026-12-19T08:32:58+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-19T00:22:59+00:00"
     }
   ]
 }
