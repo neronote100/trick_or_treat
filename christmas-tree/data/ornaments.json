@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:59:22+00:00",
+  "updated_at": "2026-12-19T15:51:08+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1659,6 +1659,36 @@
       "published_at": "2026-12-19T10:41:19+09:00",
       "project_id": "card",
       "first_seen": "2026-12-19T05:41:29+00:00"
+    },
+    {
+      "url": "https://note.com/charm_phlox8784/n/n7af8d51ea71d",
+      "title": "たくティクスさんへ🎄 ハートフルカード｜ハートフルツリー",
+      "author": "moci moci 可視総合光線療法",
+      "author_id": "charm_phlox8784",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352306420/rectangle_large_type_2_edfec536a5d36b8b6953a28c839a2237.jpg",
+      "published_at": "2026-12-19T22:39:07+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-19T15:51:05+00:00"
+    },
+    {
+      "url": "https://note.com/koigokoro_seiri/n/n70f2e8471b8d",
+      "title": "元恋人のSNSを見てしまった夜に、心を守るためにできること",
+      "author": "恋の整理室｜気持ちをほどくnote",
+      "author_id": "koigokoro_seiri",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352233357/rectangle_large_type_2_f2cbfd6977976db2fe56a88c2ba250ce.jpeg",
+      "published_at": "2026-12-19T20:12:15+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-19T15:51:05+00:00"
+    },
+    {
+      "url": "https://note.com/vanilla_project/n/nfcff7c510e2f",
+      "title": "【クリスマス企画参加】聖夜を待つ、4つの想い。｜ハートフルプレゼント｜ハートフルツリー",
+      "author": "Vanilla Project｜陽だまりの庭を育てる記録",
+      "author_id": "vanilla_project",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348041043/rectangle_large_type_2_beb0c84ece0f3936354563add6a7c6b3.png",
+      "published_at": "2026-12-19T20:05:43+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-19T15:51:07+00:00"
     }
   ],
   "sources": [
@@ -1668,7 +1698,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 152,
+      "items": 155,
       "pages": 4
     },
     {
@@ -1677,7 +1707,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 49,
+      "items": 50,
       "pages": 1
     },
     {
@@ -1704,7 +1734,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "pages": 1
     }
   ],
@@ -4838,6 +4868,56 @@
       "published_at": "2026-12-19T10:41:19+09:00",
       "project_id": "card",
       "first_seen": "2026-12-19T05:41:29+00:00"
+    },
+    {
+      "url": "https://note.com/charm_phlox8784/n/n7af8d51ea71d",
+      "title": "たくティクスさんへ🎄 ハートフルカード｜ハートフルツリー",
+      "author": "moci moci 可視総合光線療法",
+      "author_id": "charm_phlox8784",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352306420/rectangle_large_type_2_edfec536a5d36b8b6953a28c839a2237.jpg",
+      "published_at": "2026-12-19T22:39:07+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-19T15:51:05+00:00"
+    },
+    {
+      "url": "https://note.com/charm_phlox8784/n/n7af8d51ea71d",
+      "title": "たくティクスさんへ🎄 ハートフルカード｜ハートフルツリー",
+      "author": "moci moci 可視総合光線療法",
+      "author_id": "charm_phlox8784",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352306420/rectangle_large_type_2_edfec536a5d36b8b6953a28c839a2237.jpg",
+      "published_at": "2026-12-19T22:39:07+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-19T15:51:05+00:00"
+    },
+    {
+      "url": "https://note.com/koigokoro_seiri/n/n70f2e8471b8d",
+      "title": "元恋人のSNSを見てしまった夜に、心を守るためにできること",
+      "author": "恋の整理室｜気持ちをほどくnote",
+      "author_id": "koigokoro_seiri",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352233357/rectangle_large_type_2_f2cbfd6977976db2fe56a88c2ba250ce.jpeg",
+      "published_at": "2026-12-19T20:12:15+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-19T15:51:05+00:00"
+    },
+    {
+      "url": "https://note.com/vanilla_project/n/nfcff7c510e2f",
+      "title": "【クリスマス企画参加】聖夜を待つ、4つの想い。｜ハートフルプレゼント｜ハートフルツリー",
+      "author": "Vanilla Project｜陽だまりの庭を育てる記録",
+      "author_id": "vanilla_project",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348041043/rectangle_large_type_2_beb0c84ece0f3936354563add6a7c6b3.png",
+      "published_at": "2026-12-19T20:05:43+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-19T15:51:05+00:00"
+    },
+    {
+      "url": "https://note.com/vanilla_project/n/nfcff7c510e2f",
+      "title": "【クリスマス企画参加】聖夜を待つ、4つの想い。｜ハートフルプレゼント｜ハートフルツリー",
+      "author": "Vanilla Project｜陽だまりの庭を育てる記録",
+      "author_id": "vanilla_project",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348041043/rectangle_large_type_2_beb0c84ece0f3936354563add6a7c6b3.png",
+      "published_at": "2026-12-19T20:05:43+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-19T15:51:07+00:00"
     }
   ]
 }
