@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:50:12+00:00",
+  "updated_at": "2026-12-21T17:51:10+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1779,6 +1779,56 @@
       "published_at": "2026-12-21T08:29:11+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-21T01:31:59+00:00"
+    },
+    {
+      "url": "https://note.com/kakuu_kareshi/n/nb9d6ee2f0e47",
+      "title": "大好きなフォロワーさん達♡│ハートフルカード｜ハートフルツリー",
+      "author": "架空彼氏製作所｜只今充電中。",
+      "author_id": "kakuu_kareshi",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353270219/rectangle_large_type_2_88a2d0016b5adde61b2701d51e68bd4b.png",
+      "published_at": "2026-12-21T19:25:45+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-21T17:51:08+00:00"
+    },
+    {
+      "url": "https://note.com/late_mugi6/n/nd166aedbd6be",
+      "title": "第4週目のお題発表🎄🩷｜ハートフルツリー｜届けないラブレター",
+      "author": "らて｜ハートフルツリー開催中🎄🎀",
+      "author_id": "late_mugi6",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353348419/rectangle_large_type_2_5d803698fe2b54313fa7df1a388e62c8.jpg",
+      "published_at": "2026-12-21T20:10:25+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-21T17:51:09+00:00"
+    },
+    {
+      "url": "https://note.com/tamaki_saku/n/na14bc61a76b6",
+      "title": "【掌編小説】二行まで｜クリスマス｜届けないラブレター",
+      "author": "環 朔",
+      "author_id": "tamaki_saku",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353169250/rectangle_large_type_2_3d01739409801689262c991ed8364fb9.png",
+      "published_at": "2026-12-21T19:46:47+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-21T17:51:09+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/nc2a67aac2c9d",
+      "title": "ハートフルプレゼント紹介と感謝、企画への想い",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353189086/rectangle_large_type_2_3c4d68cffa92f58f7dbc71e3c6289c9c.png",
+      "published_at": "2026-12-21T20:30:06+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-21T17:51:10+00:00"
+    },
+    {
+      "url": "https://note.com/sayakichi_dq/n/n3b866409e237",
+      "title": "わかモンさんへ│ハートフルプレゼント│ハートフルツリー",
+      "author": "さやきち@隠居マネージャー",
+      "author_id": "sayakichi_dq",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352358961/rectangle_large_type_2_6f68ffc695b3a3ee210b7b1d1c9cf5b6.png",
+      "published_at": "2026-12-21T19:34:38+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-21T17:51:10+00:00"
     }
   ],
   "sources": [
@@ -1788,7 +1838,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 163,
+      "items": 168,
       "pages": 4
     },
     {
@@ -1797,7 +1847,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 52,
+      "items": 53,
       "pages": 2
     },
     {
@@ -1815,7 +1865,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 39,
+      "items": 41,
       "pages": 1
     },
     {
@@ -1824,7 +1874,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 26,
+      "items": 28,
       "pages": 1
     }
   ],
@@ -5198,6 +5248,106 @@
       "published_at": "2026-12-21T08:29:11+09:00",
       "project_id": "letter",
       "first_seen": "2026-12-21T01:31:59+00:00"
+    },
+    {
+      "url": "https://note.com/kakuu_kareshi/n/nb9d6ee2f0e47",
+      "title": "大好きなフォロワーさん達♡│ハートフルカード｜ハートフルツリー",
+      "author": "架空彼氏製作所｜只今充電中。",
+      "author_id": "kakuu_kareshi",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353270219/rectangle_large_type_2_88a2d0016b5adde61b2701d51e68bd4b.png",
+      "published_at": "2026-12-21T19:25:45+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-21T17:51:07+00:00"
+    },
+    {
+      "url": "https://note.com/late_mugi6/n/nd166aedbd6be",
+      "title": "第4週目のお題発表🎄🩷｜ハートフルツリー｜届けないラブレター",
+      "author": "らて｜ハートフルツリー開催中🎄🎀",
+      "author_id": "late_mugi6",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353348419/rectangle_large_type_2_5d803698fe2b54313fa7df1a388e62c8.jpg",
+      "published_at": "2026-12-21T20:10:25+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-21T17:51:07+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/nc2a67aac2c9d",
+      "title": "ハートフルプレゼント紹介と感謝、企画への想い",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353189086/rectangle_large_type_2_3c4d68cffa92f58f7dbc71e3c6289c9c.png",
+      "published_at": "2026-12-21T20:30:06+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-21T17:51:07+00:00"
+    },
+    {
+      "url": "https://note.com/sayakichi_dq/n/n3b866409e237",
+      "title": "わかモンさんへ│ハートフルプレゼント│ハートフルツリー",
+      "author": "さやきち@隠居マネージャー",
+      "author_id": "sayakichi_dq",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352358961/rectangle_large_type_2_6f68ffc695b3a3ee210b7b1d1c9cf5b6.png",
+      "published_at": "2026-12-21T19:34:38+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-21T17:51:07+00:00"
+    },
+    {
+      "url": "https://note.com/tamaki_saku/n/na14bc61a76b6",
+      "title": "【掌編小説】二行まで｜クリスマス｜届けないラブレター",
+      "author": "環 朔",
+      "author_id": "tamaki_saku",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353169250/rectangle_large_type_2_3d01739409801689262c991ed8364fb9.png",
+      "published_at": "2026-12-21T19:46:47+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-21T17:51:07+00:00"
+    },
+    {
+      "url": "https://note.com/kakuu_kareshi/n/nb9d6ee2f0e47",
+      "title": "大好きなフォロワーさん達♡│ハートフルカード｜ハートフルツリー",
+      "author": "架空彼氏製作所｜只今充電中。",
+      "author_id": "kakuu_kareshi",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353270219/rectangle_large_type_2_88a2d0016b5adde61b2701d51e68bd4b.png",
+      "published_at": "2026-12-21T19:25:45+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-21T17:51:08+00:00"
+    },
+    {
+      "url": "https://note.com/late_mugi6/n/nd166aedbd6be",
+      "title": "第4週目のお題発表🎄🩷｜ハートフルツリー｜届けないラブレター",
+      "author": "らて｜ハートフルツリー開催中🎄🎀",
+      "author_id": "late_mugi6",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353348419/rectangle_large_type_2_5d803698fe2b54313fa7df1a388e62c8.jpg",
+      "published_at": "2026-12-21T20:10:25+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-21T17:51:09+00:00"
+    },
+    {
+      "url": "https://note.com/tamaki_saku/n/na14bc61a76b6",
+      "title": "【掌編小説】二行まで｜クリスマス｜届けないラブレター",
+      "author": "環 朔",
+      "author_id": "tamaki_saku",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353169250/rectangle_large_type_2_3d01739409801689262c991ed8364fb9.png",
+      "published_at": "2026-12-21T19:46:47+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-21T17:51:09+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/nc2a67aac2c9d",
+      "title": "ハートフルプレゼント紹介と感謝、企画への想い",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353189086/rectangle_large_type_2_3c4d68cffa92f58f7dbc71e3c6289c9c.png",
+      "published_at": "2026-12-21T20:30:06+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-21T17:51:10+00:00"
+    },
+    {
+      "url": "https://note.com/sayakichi_dq/n/n3b866409e237",
+      "title": "わかモンさんへ│ハートフルプレゼント│ハートフルツリー",
+      "author": "さやきち@隠居マネージャー",
+      "author_id": "sayakichi_dq",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352358961/rectangle_large_type_2_6f68ffc695b3a3ee210b7b1d1c9cf5b6.png",
+      "published_at": "2026-12-21T19:34:38+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-21T17:51:10+00:00"
     }
   ]
 }
