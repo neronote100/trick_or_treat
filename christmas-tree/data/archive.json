@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:48:50+00:00",
+  "updated_at": "2026-12-23T15:43:39+00:00",
   "articles": [
     {
       "url": "https://note.com/ai_08creator/n/ne567607116c9",
@@ -6120,6 +6120,16 @@
       "published_at": "2026-12-20T12:00:00+09:00",
       "project_id": "prince-play",
       "first_seen": "2026-12-20T07:57:39+00:00"
+    },
+    {
+      "url": "https://note.com/love_chance/n/ne617d1a562f6",
+      "title": "年中サンタコスの私が、サンタコスのプロンプト試したらどうなるかやってみた♪ファッションショー🎄✨",
+      "author": "LOVEちゃん♡｜サンタクラシ🍄",
+      "author_id": "love_chance",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354508763/rectangle_large_type_2_1027150a739ca946a34b7afc777e6bb6.png",
+      "published_at": "2026-12-23T22:53:33+09:00",
+      "project_id": "prince-play",
+      "first_seen": "2026-12-23T15:43:34+00:00"
     }
   ],
   "sources": [
@@ -6129,7 +6139,7 @@
       "project_id": "prince-play",
       "tag": "王子ごっこ",
       "ok": true,
-      "items": 237,
+      "items": 238,
       "pages": 5
     },
     {
