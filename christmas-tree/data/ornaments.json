@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:28:39+00:00",
+  "updated_at": "2026-12-25T01:44:26+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -1952,7 +1952,7 @@
     },
     {
       "url": "https://note.com/lucid_guppy4450/n/n48a9143bb3b6",
-      "title": "今年はもう一度、サンタクロースになってみた。",
+      "title": "今年はもう一度、サンタクロースになってみた。│ハートフルプレゼント│ハートフルツリー",
       "author": "ゆきぽ🦥🌿愛のハブ空港✈️",
       "author_id": "lucid_guppy4450",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/354237215/rectangle_large_type_2_0169b58e675a710b2338c9443eff3767.png",
@@ -1969,6 +1969,16 @@
       "published_at": "2026-12-25T06:09:06+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-24T21:28:37+00:00"
+    },
+    {
+      "url": "https://note.com/saigo_wa_kan/n/nf2936efa0e06",
+      "title": "願わくば｜奇跡｜届けないラブレター」",
+      "author": "山田、最後は勘。",
+      "author_id": "saigo_wa_kan",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354956409/rectangle_large_type_2_415073b7fe3014a1df955ace8cd51751.jpg",
+      "published_at": "2026-12-25T08:13:29+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-25T01:44:25+00:00"
     }
   ],
   "sources": [
@@ -1978,7 +1988,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 180,
+      "items": 181,
       "pages": 4
     },
     {
@@ -2005,7 +2015,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 44,
+      "items": 45,
       "pages": 1
     },
     {
@@ -5731,7 +5741,7 @@
     },
     {
       "url": "https://note.com/lucid_guppy4450/n/n48a9143bb3b6",
-      "title": "今年はもう一度、サンタクロースになってみた。",
+      "title": "今年はもう一度、サンタクロースになってみた。│ハートフルプレゼント│ハートフルツリー",
       "author": "ゆきぽ🦥🌿愛のハブ空港✈️",
       "author_id": "lucid_guppy4450",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/354237215/rectangle_large_type_2_0169b58e675a710b2338c9443eff3767.png",
@@ -5758,6 +5768,26 @@
       "published_at": "2026-12-25T06:09:06+09:00",
       "project_id": "confession",
       "first_seen": "2026-12-24T21:28:37+00:00"
+    },
+    {
+      "url": "https://note.com/saigo_wa_kan/n/nf2936efa0e06",
+      "title": "願わくば｜奇跡｜届けないラブレター」",
+      "author": "山田、最後は勘。",
+      "author_id": "saigo_wa_kan",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354956409/rectangle_large_type_2_415073b7fe3014a1df955ace8cd51751.jpg",
+      "published_at": "2026-12-25T08:13:29+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-25T01:44:22+00:00"
+    },
+    {
+      "url": "https://note.com/saigo_wa_kan/n/nf2936efa0e06",
+      "title": "願わくば｜奇跡｜届けないラブレター」",
+      "author": "山田、最後は勘。",
+      "author_id": "saigo_wa_kan",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354956409/rectangle_large_type_2_415073b7fe3014a1df955ace8cd51751.jpg",
+      "published_at": "2026-12-25T08:13:29+09:00",
+      "project_id": "letter",
+      "first_seen": "2026-12-25T01:44:25+00:00"
     }
   ]
 }
