@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:03:53+00:00",
+  "updated_at": "2026-12-31T14:20:52+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -2349,6 +2349,36 @@
       "published_at": "2026-12-31T12:54:13+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-31T06:03:52+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n4be145195b60",
+      "title": "今年最後の「ありがとう」｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359372851/rectangle_large_type_2_b9ae220ec3a281033d121131b2dc8722.jpg",
+      "published_at": "2026-12-31T23:00:37+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-31T14:20:49+00:00"
+    },
+    {
+      "url": "https://note.com/wise_rat6355/n/n0230a97c5c62",
+      "title": "【綴り灯便り】第４号｜５つの灯りへ、スキのつづきを｜君に好きって伝えたい│ハートフルツリー",
+      "author": "雪綴ゆき",
+      "author_id": "wise_rat6355",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359146333/rectangle_large_type_2_be3e638a7ef6b71136d18df851aed47f.png",
+      "published_at": "2026-12-31T18:01:22+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-31T14:20:50+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/n364d4e02cb65",
+      "title": "【今年最後の超大作‼️】スタンクロースの今年最後のプレゼント|ハートフルプレゼント",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357701495/rectangle_large_type_2_5745660117cc5cf624ccb456f3eeb6ed.png",
+      "published_at": "2026-12-31T17:00:00+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-31T14:20:52+00:00"
     }
   ],
   "sources": [
@@ -2358,7 +2388,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 212,
+      "items": 214,
       "pages": 5
     },
     {
@@ -2367,7 +2397,7 @@
       "project_id": "card",
       "tag": "ハートフルカード",
       "ok": true,
-      "items": 70,
+      "items": 71,
       "pages": 2
     },
     {
@@ -2376,7 +2406,7 @@
       "project_id": "confession",
       "tag": "君に好きって伝えたい",
       "ok": true,
-      "items": 65,
+      "items": 66,
       "pages": 2
     },
     {
@@ -2385,7 +2415,7 @@
       "project_id": "letter",
       "tag": "届けないラブレター",
       "ok": true,
-      "items": 56,
+      "items": 55,
       "pages": 2
     },
     {
@@ -2394,7 +2424,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 39,
+      "items": 40,
       "pages": 1
     }
   ],
@@ -6878,6 +6908,86 @@
       "published_at": "2026-12-31T12:54:13+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-31T06:03:52+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n4be145195b60",
+      "title": "今年最後の「ありがとう」｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359372851/rectangle_large_type_2_b9ae220ec3a281033d121131b2dc8722.jpg",
+      "published_at": "2026-12-31T23:00:37+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-31T14:20:48+00:00"
+    },
+    {
+      "url": "https://note.com/mirainowa/n/n7369361a8c86",
+      "title": "🌹絶賛フォロワー募集中のお2人をご紹介🌹フォロワー1万人突破！【恋文✉️ルイからマミーへ✨】君に好きって伝えたい│ハートフルツリー",
+      "author": "きのうち まみ｜水が映し出す現実創造の仕組み",
+      "author_id": "mirainowa",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/337257786/rectangle_large_type_2_8a537c2f95df15d729ad36706d805b20.jpg",
+      "published_at": "2026-11-18T20:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-31T14:20:48+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/n364d4e02cb65",
+      "title": "【今年最後の超大作‼️】スタンクロースの今年最後のプレゼント|ハートフルプレゼント",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357701495/rectangle_large_type_2_5745660117cc5cf624ccb456f3eeb6ed.png",
+      "published_at": "2026-12-31T17:00:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-31T14:20:48+00:00"
+    },
+    {
+      "url": "https://note.com/wise_rat6355/n/n0230a97c5c62",
+      "title": "【綴り灯便り】第４号｜５つの灯りへ、スキのつづきを｜君に好きって伝えたい│ハートフルツリー",
+      "author": "雪綴ゆき",
+      "author_id": "wise_rat6355",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359146333/rectangle_large_type_2_be3e638a7ef6b71136d18df851aed47f.png",
+      "published_at": "2026-12-31T18:01:22+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-31T14:20:48+00:00"
+    },
+    {
+      "url": "https://note.com/hip_badger4262/n/n4be145195b60",
+      "title": "今年最後の「ありがとう」｜ハートフルカード｜ハートフルツリー",
+      "author": "ウタ｜楽しみながらnoteを続けよう✨",
+      "author_id": "hip_badger4262",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359372851/rectangle_large_type_2_b9ae220ec3a281033d121131b2dc8722.jpg",
+      "published_at": "2026-12-31T23:00:37+09:00",
+      "project_id": "card",
+      "first_seen": "2026-12-31T14:20:49+00:00"
+    },
+    {
+      "url": "https://note.com/mirainowa/n/n7369361a8c86",
+      "title": "🌹絶賛フォロワー募集中のお2人をご紹介🌹フォロワー1万人突破！【恋文✉️ルイからマミーへ✨】君に好きって伝えたい│ハートフルツリー",
+      "author": "きのうち まみ｜水が映し出す現実創造の仕組み",
+      "author_id": "mirainowa",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/337257786/rectangle_large_type_2_8a537c2f95df15d729ad36706d805b20.jpg",
+      "published_at": "2026-11-18T20:00:00+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-31T14:20:50+00:00"
+    },
+    {
+      "url": "https://note.com/wise_rat6355/n/n0230a97c5c62",
+      "title": "【綴り灯便り】第４号｜５つの灯りへ、スキのつづきを｜君に好きって伝えたい│ハートフルツリー",
+      "author": "雪綴ゆき",
+      "author_id": "wise_rat6355",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359146333/rectangle_large_type_2_be3e638a7ef6b71136d18df851aed47f.png",
+      "published_at": "2026-12-31T18:01:22+09:00",
+      "project_id": "confession",
+      "first_seen": "2026-12-31T14:20:50+00:00"
+    },
+    {
+      "url": "https://note.com/mute_mink3681/n/n364d4e02cb65",
+      "title": "【今年最後の超大作‼️】スタンクロースの今年最後のプレゼント|ハートフルプレゼント",
+      "author": "賢者スタン＠相互フォロー｜クリスマス企画開催中‼️",
+      "author_id": "mute_mink3681",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357701495/rectangle_large_type_2_5745660117cc5cf624ccb456f3eeb6ed.png",
+      "published_at": "2026-12-31T17:00:00+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-31T14:20:52+00:00"
     }
   ]
 }
