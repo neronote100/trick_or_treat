@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:20:52+00:00",
+  "updated_at": "2026-12-31T21:00:42+00:00",
   "articles": [
     {
       "url": "https://note.com/00irea00/n/ndb6db045f483",
@@ -224,7 +224,7 @@
     {
       "url": "https://note.com/4i1d0m6k/n/n6ce64d3f2e37",
       "title": "#YYF 12月も遊びまくろう～💛 noteのイベント・参加型企画・プロンプトを集めてみたｗ【11月30日版】",
-      "author": "遊流亭（ゆるてい）よたろう｜年内・相互フォロー希望中",
+      "author": "遊流亭（ゆるてい）よたろう",
       "author_id": "4i1d0m6k",
       "thumbnail": "",
       "published_at": "2026-11-30T09:00:41+09:00",
@@ -2379,6 +2379,16 @@
       "published_at": "2026-12-31T17:00:00+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-31T14:20:52+00:00"
+    },
+    {
+      "url": "https://note.com/fond_holly3483/n/n76ffc17fc1be",
+      "title": "幸せを運ぶ旅人さんへ│ハートフルプレゼント│ハートフルツリー",
+      "author": "やまこん/日々の習慣と気づきを生活の中にとりいれていく/自信なしからのゆっくり成長記録",
+      "author_id": "fond_holly3483",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359413557/rectangle_large_type_2_02f0c799ae4ba5a5bfb2a8fb26bb53a7.png",
+      "published_at": "2026-12-31T23:59:00+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-31T21:00:42+00:00"
     }
   ],
   "sources": [
@@ -2388,7 +2398,7 @@
       "project_id": "common",
       "tag": "ハートフルツリー",
       "ok": true,
-      "items": 214,
+      "items": 215,
       "pages": 5
     },
     {
@@ -2424,7 +2434,7 @@
       "project_id": "santa",
       "tag": "ハートフルプレゼント",
       "ok": true,
-      "items": 40,
+      "items": 41,
       "pages": 1
     }
   ],
@@ -2773,7 +2783,7 @@
     {
       "url": "https://note.com/4i1d0m6k/n/n6ce64d3f2e37",
       "title": "#YYF 12月も遊びまくろう～💛 noteのイベント・参加型企画・プロンプトを集めてみたｗ【11月30日版】",
-      "author": "遊流亭（ゆるてい）よたろう｜年内・相互フォロー希望中",
+      "author": "遊流亭（ゆるてい）よたろう",
       "author_id": "4i1d0m6k",
       "thumbnail": "",
       "published_at": "2026-11-30T09:00:41+09:00",
@@ -6988,6 +6998,26 @@
       "published_at": "2026-12-31T17:00:00+09:00",
       "project_id": "santa",
       "first_seen": "2026-12-31T14:20:52+00:00"
+    },
+    {
+      "url": "https://note.com/fond_holly3483/n/n76ffc17fc1be",
+      "title": "幸せを運ぶ旅人さんへ│ハートフルプレゼント│ハートフルツリー",
+      "author": "やまこん/日々の習慣と気づきを生活の中にとりいれていく/自信なしからのゆっくり成長記録",
+      "author_id": "fond_holly3483",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359413557/rectangle_large_type_2_02f0c799ae4ba5a5bfb2a8fb26bb53a7.png",
+      "published_at": "2026-12-31T23:59:00+09:00",
+      "project_id": "common",
+      "first_seen": "2026-12-31T21:00:38+00:00"
+    },
+    {
+      "url": "https://note.com/fond_holly3483/n/n76ffc17fc1be",
+      "title": "幸せを運ぶ旅人さんへ│ハートフルプレゼント│ハートフルツリー",
+      "author": "やまこん/日々の習慣と気づきを生活の中にとりいれていく/自信なしからのゆっくり成長記録",
+      "author_id": "fond_holly3483",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359413557/rectangle_large_type_2_02f0c799ae4ba5a5bfb2a8fb26bb53a7.png",
+      "published_at": "2026-12-31T23:59:00+09:00",
+      "project_id": "santa",
+      "first_seen": "2026-12-31T21:00:42+00:00"
     }
   ]
 }
